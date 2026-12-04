@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Personal badminton training reference: warm-up, legs, core, gym, theraband and stretching clips.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏸</text></svg>">
+<title>Badminton Exercise Library</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --surface: #ffffff; --ink: #1c1d1f; --muted: #66686d; --line: #e3e1da;
+    --accent: #c8102e; --accent-soft: #fbe9ec; --chip: #ecebe6; --shadow: 0 1px 2px rgba(0,0,0,.05), 0 4px 16px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141517; --surface: #1d1f22; --ink: #ecebe8; --muted: #9a9ca1; --line: #2c2f33;
+      --accent: #ff5a6e; --accent-soft: #3a1f25; --chip: #26292d; --shadow: 0 1px 2px rgba(0,0,0,.3);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 120px; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: inherit; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+
+  header.top { padding: 36px 0 18px; }
+  header.top h1 { margin: 0 0 6px; font-size: clamp(26px, 4vw, 36px); letter-spacing: -.02em; }
+  header.top p { margin: 0; color: var(--muted); max-width: 70ch; }
+
+  nav.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent);
+            backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  nav.bar .wrap { display: flex; gap: 10px; align-items: center; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 auto; }
+  .chip { border: 0; background: var(--chip); color: var(--ink); padding: 6px 12px; border-radius: 999px;
+          font: inherit; font-size: 13.5px; cursor: pointer; white-space: nowrap; }
+  .chip .n { color: var(--muted); margin-left: 4px; font-size: 12px; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .chip[aria-pressed="true"] .n { color: inherit; opacity: .7; }
+  .tools { display: flex; gap: 8px; align-items: center; }
+  input[type=search] { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line);
+                       background: var(--surface); color: var(--ink); width: 200px; }
+  .toggle { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
+
+  section.cat { padding: 28px 0 8px; }
+  section.cat[hidden] { display: none; }
+  .cat-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-bottom: 6px; }
+  .cat-head h2 { margin: 0; font-size: 22px; letter-spacing: -.01em; }
+  .cat-head .src { font-size: 13px; color: var(--muted); }
+  .cat-head .src a { color: var(--muted); }
+  .cat-sub { margin: 0 0 10px; color: var(--muted); }
+  .plan { display: inline-block; background: var(--accent-soft); border-left: 3px solid var(--accent);
+          padding: 8px 12px; border-radius: 6px; font-size: 14px; margin-bottom: 16px; }
+  h3.group { grid-column: 1 / -1; margin: 10px 0 -4px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow);
+          display: flex; flex-direction: column; border: 1px solid var(--line); }
+  .card[hidden] { display: none; }
+  .media { position: relative; aspect-ratio: 16 / 9; background: #000; cursor: zoom-in; }
+  .media video { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .num { position: absolute; top: 8px; left: 8px; background: rgba(0,0,0,.65); color: #fff; font-size: 12px; font-weight: 600;
+         padding: 2px 8px; border-radius: 999px; }
+  .dur { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,.55); color: #fff; font-size: 11px; padding: 1px 6px; border-radius: 4px; }
+  .body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .card h4 { margin: 0; font-size: 16px; line-height: 1.3; }
+  .reps { flex: none; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+          padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .cue { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
+  .orig { font-size: 12.5px; color: var(--muted); text-decoration: none; align-self: flex-start; }
+  .orig:hover { color: var(--accent); text-decoration: underline; }
+  .empty { padding: 40px 0; color: var(--muted); text-align: center; }
+
+  footer { color: var(--muted); font-size: 13px; padding: 30px 0 50px; border-top: 1px solid var(--line); margin-top: 30px; }
+
+  /* Viewer */
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(1100px, 96vw); width: 100%; color: #fff; }
+  dialog::backdrop { background: rgba(10,10,12,.88); }
+  .viewer video { width: 100%; max-height: 72vh; background: #000; border-radius: 10px; display: block; }
+  .viewer .meta { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-top: 12px; flex-wrap: wrap; }
+  .viewer h4 { margin: 0 0 4px; font-size: 20px; }
+  .viewer .vcue { margin: 0; color: #c9cacc; max-width: 70ch; }
+  .viewer .vcat { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #9a9ca1; margin-bottom: 4px; }
+  .vbtns { display: flex; gap: 6px; flex-wrap: wrap; }
+  .vbtns button, .vbtns a { font: inherit; font-size: 13px; background: #2a2c30; color: #fff; border: 0; padding: 7px 12px;
+                            border-radius: 8px; cursor: pointer; text-decoration: none; }
+  .vbtns button[aria-pressed="true"] { background: #fff; color: #111; }
+  .vbtns button:hover, .vbtns a:hover { background: #3a3d42; }
+  .vbtns button[aria-pressed="true"]:hover { background: #fff; }
+  .close { position: absolute; top: -6px; right: 0; transform: translateY(-100%); background: none; border: 0; color: #fff;
+           font-size: 28px; cursor: pointer; line-height: 1; padding: 4px 8px; }
+  .viewer { position: relative; padding-top: 34px; }
+  .hint { font-size: 12px; color: #8b8d92; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Badminton Exercise Library</h1>
+    <p id="summary"></p>
+  </div>
+</header>
+
+<nav class="bar" aria-label="Categories">
+  <div class="wrap">
+    <div class="chips" id="chips"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="Search exercises…" aria-label="Search exercises">
+      <label class="toggle"><input type="checkbox" id="autoplay" checked> Autoplay</label>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="main"></main>
+<p class="wrap empty" id="empty" hidden>No exercises match your search.</p>
+
+<footer>
+  <div class="wrap">
+    All clips are cut from videos by <a href="https://www.youtube.com/@BadmintonInsight" target="_blank" rel="noopener">Badminton Insight</a> on YouTube, for personal training reference.
+    Each card links back to the exact moment in the original video.
+  </div>
+</footer>
+
+<dialog id="viewer" aria-label="Exercise viewer">
+  <div class="viewer">
+    <button class="close" id="vclose" aria-label="Close">×</button>
+    <video id="vvideo" controls loop muted playsinline></video>
+    <div class="meta">
+      <div>
+        <div class="vcat" id="vcat"></div>
+        <h4 id="vtitle"></h4>
+        <p class="vcue" id="vcue"></p>
+      </div>
+      <div class="vbtns">
+        <button id="vprev" aria-label="Previous exercise">← Prev</button>
+        <button id="vnext" aria-label="Next exercise">Next →</button>
+        <button data-speed="0.5">0.5×</button>
+        <button data-speed="0.75">0.75×</button>
+        <button data-speed="1" aria-pressed="true">1×</button>
+        <a id="vorig" target="_blank" rel="noopener">Original ↗</a>
+      </div>
+    </div>
+    <div class="hint">← / → to switch exercise · Space to pause · Esc to close</div>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const data = window.EXERCISE_DATA;
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+  const ytLink = (video, start) => `https://www.youtube.com/watch?v=${video}&t=${start}s`;
+
+  const flat = [];            // every exercise in page order, for the viewer's prev/next
+  const main = document.getElementById("main");
+  const chips = document.getElementById("chips");
+  let total = 0;
+
+  // Build sections and cards
+  for (const cat of data.categories) {
+    const sec = el("section", "cat"); sec.id = cat.key; sec.dataset.key = cat.key;
+    const head = el("div", "cat-head");
+    head.append(el("h2", null, cat.title));
+    const src = el("span", "src", "Source: ");
+    const a = el("a", null, cat.videoTitle); a.href = `https://www.youtube.com/watch?v=${cat.video}`; a.target = "_blank"; a.rel = "noopener";
+    src.append(a); head.append(src);
+    sec.append(head, el("p", "cat-sub", cat.subtitle));
+    if (cat.plan) sec.append(el("div", "plan", cat.plan));
+
+    const grid = el("div", "grid");
+    let group = null;
+    cat.exercises.forEach((ex, i) => {
+      if (ex.group && ex.group !== group) { group = ex.group; grid.append(el("h3", "group", group)); }
+      const item = { ...ex, cat, index: i };
+      flat.push(item);
+
+      const card = el("article", "card");
+      card.dataset.search = `${ex.name} ${ex.cue} ${cat.title} ${ex.group || ""}`.toLowerCase();
+      const media = el("div", "media");
+      media.title = "Open larger";
+      const v = document.createElement("video");
+      Object.assign(v, { muted: true, loop: true, playsInline: true, preload: "none", poster: ex.poster });
+      v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
+      v.dataset.src = ex.clip;
+      media.append(v, el("span", "num", String(i + 1)), el("span", "dur", `${Math.round(ex.duration)}s`));
+      media.addEventListener("click", () => openViewer(flat.indexOf(item)));
+
+      const body = el("div", "body");
+      const row = el("div", "title-row");
+      row.append(el("h4", null, ex.name));
+      if (ex.reps) row.append(el("span", "reps", ex.reps));
+      const link = el("a", "orig", `▶ Original at ${fmt(ex.start)}`);
+      link.href = ytLink(cat.video, ex.start); link.target = "_blank"; link.rel = "noopener";
+      body.append(row, el("p", "cue", ex.cue), link);
+      card.append(media, body);
+      grid.append(card);
+      item.card = card;
+    });
+    sec.append(grid);
+    main.append(sec);
+    total += cat.exercises.length;
+
+    const chip = el("button", "chip", cat.title);
+    chip.append(el("span", "n", String(cat.exercises.length)));
+    chip.dataset.key = cat.key; chip.setAttribute("aria-pressed", "false");
+    chips.append(chip);
+  }
+  const allChip = el("button", "chip", "All"); allChip.append(el("span", "n", String(total)));
+  allChip.dataset.key = ""; allChip.setAttribute("aria-pressed", "true");
+  chips.prepend(allChip);
+  document.getElementById("summary").textContent =
+    `${total} exercises across ${data.categories.length} sets: warm-up, legs, core, gym, theraband and stretching. ` +
+    `Click any clip to open it larger and slow it down.`;
+
+  // Play clips only while they're on screen
+  const autoplay = document.getElementById("autoplay");
+  if (reduceMotion) autoplay.checked = false;
+  const visible = new Set();
+  const load = v => { if (!v.src) v.src = v.dataset.src; };
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      const v = e.target;
+      if (e.isIntersecting) { visible.add(v); if (autoplay.checked) { load(v); v.play().catch(() => {}); } }
+      else { visible.delete(v); v.pause(); }
+    }
+  }, { threshold: 0.35 });
+  document.querySelectorAll(".media video").forEach(v => {
+    io.observe(v);
+    v.parentElement.addEventListener("mouseenter", () => { if (!autoplay.checked) { load(v); v.play().catch(() => {}); } });
+    v.parentElement.addEventListener("mouseleave", () => { if (!autoplay.checked) v.pause(); });
+  });
+  autoplay.addEventListener("change", () => {
+    for (const v of visible) { if (autoplay.checked) { load(v); v.play().catch(() => {}); } else v.pause(); }
+  });
+
+  // Filtering: category chips + search
+  let activeKey = "";
+  const q = document.getElementById("q");
+  function applyFilter() {
+    const term = q.value.trim().toLowerCase();
+    let shown = 0;
+    document.querySelectorAll("section.cat").forEach(sec => {
+      const inCat = !activeKey || sec.dataset.key === activeKey;
+      let n = 0;
+      sec.querySelectorAll(".card").forEach(c => {
+        const ok = inCat && (!term || c.dataset.search.includes(term));
+        c.hidden = !ok; if (ok) n++;
+      });
+      sec.querySelectorAll("h3.group").forEach(h => h.hidden = !!term);
+      sec.hidden = n === 0; shown += n;
+    });
+    document.getElementById("empty").hidden = shown > 0;
+  }
+  chips.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    activeKey = b.dataset.key;
+    chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
+    applyFilter();
+    window.scrollTo({ top: document.getElementById("main").offsetTop - 70, behavior: "smooth" });
+  });
+  q.addEventListener("input", applyFilter);
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+  // Viewer
+  const dlg = document.getElementById("viewer");
+  const vv = document.getElementById("vvideo");
+  let cur = -1, speed = 1;
+  const visibleItems = () => flat.filter(it => !it.card.hidden);
+  function show(i) {
+    const it = flat[i]; cur = i;
+    vv.src = it.clip; vv.poster = it.poster; vv.playbackRate = speed; vv.play().catch(() => {});
+    document.getElementById("vcat").textContent = `${it.cat.title} · ${it.index + 1} of ${it.cat.exercises.length}`;
+    document.getElementById("vtitle").textContent = it.name + (it.reps ? ` · ${it.reps}` : "");
+    document.getElementById("vcue").textContent = it.cue;
+    document.getElementById("vorig").href = ytLink(it.cat.video, it.start);
+  }
+  function step(d) {
+    const list = visibleItems(); if (!list.length) return;
+    const pos = list.indexOf(flat[cur]);
+    show(flat.indexOf(list[(pos + d + list.length) % list.length]));
+  }
+  function openViewer(i) { show(i); dlg.showModal(); }
+  document.getElementById("vprev").onclick = () => step(-1);
+  document.getElementById("vnext").onclick = () => step(1);
+  document.getElementById("vclose").onclick = () => dlg.close();
+  dlg.addEventListener("close", () => { vv.pause(); vv.removeAttribute("src"); vv.load(); });
+  dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+  document.querySelectorAll("[data-speed]").forEach(b => b.addEventListener("click", () => {
+    speed = parseFloat(b.dataset.speed); vv.playbackRate = speed;
+    document.querySelectorAll("[data-speed]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+  }));
+  document.addEventListener("keydown", e => {
+    if (!dlg.open) return;
+    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+    else if (e.key === " " && e.target.tagName !== "VIDEO") { e.preventDefault(); vv.paused ? vv.play() : vv.pause(); }
+  });
+})();
+</script>
+</body>
+</html>
