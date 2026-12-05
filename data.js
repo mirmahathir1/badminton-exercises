@@ -1,4 +1,35 @@
 window.EXERCISE_DATA = {
+ "filters": [
+  {
+   "name": "Type",
+   "multi": false,
+   "tags": [
+    "Warm-up",
+    "Exercise",
+    "Stretch"
+   ]
+  },
+  {
+   "name": "Space",
+   "multi": false,
+   "tags": [
+    "Court",
+    "Gym",
+    "Large space",
+    "Small space"
+   ]
+  },
+  {
+   "name": "Equipment",
+   "multi": true,
+   "tags": [
+    "No equipment",
+    "Gym equipment",
+    "Minimal equipment",
+    "Racket and/or shuttle"
+   ]
+  }
+ ],
  "categories": [
   {
    "key": "warmup",
@@ -7,6 +38,9 @@ window.EXERCISE_DATA = {
    "plan": "Times are from the video's on-screen countdown. Activation & mobility → movement prep → heart starters → explosive movement, about 8 minutes in total.",
    "video": "OrvAMerIaug",
    "videoTitle": "8 Minute Badminton Warm Up (Follow Along)",
+   "tags": [
+    "Warm-up"
+   ],
    "exercises": [
     {
      "id": "jog",
@@ -19,6 +53,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 42,
      "duration": 8.0,
      "clip": "clips/warmup/jog.mp4",
@@ -35,6 +73,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~15 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 53,
      "duration": 12.0,
      "clip": "clips/warmup/knee-hug-calf-raise.mp4",
@@ -51,6 +93,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 69,
      "duration": 8.0,
      "clip": "clips/warmup/calf-pumps.mp4",
@@ -67,6 +113,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "2× each side · ~30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 79,
      "duration": 16.0,
      "clip": "clips/warmup/lunge-rotate.mp4",
@@ -83,6 +133,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~15 s each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 121,
      "duration": 13.0,
      "clip": "clips/warmup/arabesques.mp4",
@@ -99,6 +153,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 150,
      "duration": 16.0,
      "clip": "clips/warmup/squat-rotate.mp4",
@@ -115,6 +173,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "2 rounds each leg · ~45 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 184,
      "duration": 18.0,
      "clip": "clips/warmup/clockwork-lunges.mp4",
@@ -131,6 +193,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~15 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 240,
      "duration": 8.5,
      "clip": "clips/warmup/shoulder-taps.mp4",
@@ -147,6 +213,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "10 s × 2 rounds",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 265,
      "duration": 8.0,
      "clip": "clips/warmup/high-knees.mp4",
@@ -163,6 +233,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "10 s × 2 rounds",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 275,
      "duration": 9.0,
      "clip": "clips/warmup/heel-taps.mp4",
@@ -179,6 +253,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "15 s each side × 2",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 330,
      "duration": 15.0,
      "clip": "clips/warmup/chasse.mp4",
@@ -195,6 +273,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 414,
      "duration": 7.0,
      "clip": "clips/warmup/pogos.mp4",
@@ -211,6 +293,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 423,
      "duration": 10.0,
      "clip": "clips/warmup/split-squat-jumps.mp4",
@@ -227,6 +313,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 438,
      "duration": 12.0,
      "clip": "clips/warmup/lateral-skaters.mp4",
@@ -243,6 +333,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 452,
      "duration": 12.0,
      "clip": "clips/warmup/side-split-steps.mp4",
@@ -259,6 +353,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "~15 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "start": 466,
      "duration": 15.0,
      "clip": "clips/warmup/directional-split-steps.mp4",
@@ -273,6 +371,9 @@ window.EXERCISE_DATA = {
    "plan": "Mobility & movement prep: 8 reps each side, kept fast-paced. Pulse raisers: one length each in a strip about two court widths long, about 2 minutes. Explosive: 6 reps, or 4 if you're tiring. Optional last minute: coordination and reactions, e.g. throwing tennis balls to each other.",
    "video": "MTX-CAy0WRY",
    "videoTitle": "Badminton Specific Warm Up In 10 MINUTES!",
+   "tags": [
+    "Warm-up"
+   ],
    "exercises": [
     {
      "id": "knee-to-wall",
@@ -280,6 +381,10 @@ window.EXERCISE_DATA = {
      "name": "Knee to Wall",
      "cue": "Facing a wall, one foot a short way back: drive the knee forward to touch the wall, heel staying down. Mobilises calves and achilles.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "0:57",
@@ -297,6 +402,10 @@ window.EXERCISE_DATA = {
      "name": "Adductor Activation",
      "cue": "Lie on your back, bring one leg up and across your body, then out to the other side.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:05.2",
@@ -314,6 +423,10 @@ window.EXERCISE_DATA = {
      "name": "Single-Leg Hamstring Bridge",
      "cue": "On your back with one leg raised, drive up through the other heel and squeeze the glutes until hip, quad and core are in a straight line.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:14",
@@ -331,6 +444,10 @@ window.EXERCISE_DATA = {
      "name": "Glute Activation (Side-Lying Leg Raise)",
      "cue": "Lie on your side and raise the straight top leg, then lower it with control.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:23.9",
@@ -348,6 +465,10 @@ window.EXERCISE_DATA = {
      "name": "Thread the Needle",
      "cue": "On hands and knees, reach one arm up to the ceiling, then thread it under your body. Mobilises the shoulders and thoracic rotation.",
      "reps": "8 each arm",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:34.8",
@@ -365,6 +486,10 @@ window.EXERCISE_DATA = {
      "name": "Single-Leg Arabesque",
      "cue": "Balance on one leg and hinge forward as the other leg extends back, then drive the knee through. Keep the hips square and stay controlled.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:02",
@@ -382,6 +507,10 @@ window.EXERCISE_DATA = {
      "name": "Squat with Rotation",
      "cue": "Squat down and touch the floor, then rotate and reach one arm up to the ceiling. Alternate sides.",
      "reps": "8 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:14.8",
@@ -399,6 +528,10 @@ window.EXERCISE_DATA = {
      "name": "Clockwork Lunges",
      "cue": "Lunge in different directions around you (forward, side, back), returning to the centre each time.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:27.6",
@@ -416,6 +549,10 @@ window.EXERCISE_DATA = {
      "name": "Jog & Side Steps",
      "cue": "Jog 4 lengths, then side-step one length each way.",
      "reps": "4 lengths + 1 each way",
+     "tags": [
+      "Large space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:03.2",
@@ -433,6 +570,10 @@ window.EXERCISE_DATA = {
      "name": "Forward & Backward Chassé",
      "cue": "One length chasséing forwards, one back. Knees bent and centre of gravity low: prepares split steps and push-offs.",
      "reps": "1 length each",
+     "tags": [
+      "Large space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:11.8",
@@ -450,6 +591,10 @@ window.EXERCISE_DATA = {
      "name": "Side Twists",
      "cue": "Travel sideways, twisting your hips so the feet cross in front and behind. Takes a bit of coordination.",
      "reps": "1 length each way",
+     "tags": [
+      "Large space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:24.5",
@@ -467,6 +612,10 @@ window.EXERCISE_DATA = {
      "name": "Heel Kicks & High Knees",
      "cue": "One length of heel kicks, then one length of high knees.",
      "reps": "1 length each",
+     "tags": [
+      "Large space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:34.2",
@@ -484,6 +633,10 @@ window.EXERCISE_DATA = {
      "name": "Calf Jumps",
      "cue": "Bounce off the balls of your feet: maximum height, minimum time on the floor.",
      "reps": "6 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:18.5",
@@ -501,6 +654,10 @@ window.EXERCISE_DATA = {
      "name": "Vertical Jumps",
      "cue": "Squat down and jump as high as you can, landing softly.",
      "reps": "6 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:29.8",
@@ -518,6 +675,10 @@ window.EXERCISE_DATA = {
      "name": "Split Squat Jumps",
      "cue": "From a lunge, jump and switch legs in the air, landing in a lunge. Prepares you for explosive lunges.",
      "reps": "6 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:36.1",
@@ -535,6 +696,10 @@ window.EXERCISE_DATA = {
      "name": "Lateral Skater Jumps",
      "cue": "Push off strongly sideways from one leg and land on the other, on balance and in control.",
      "reps": "6 each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:44.6",
@@ -552,6 +717,10 @@ window.EXERCISE_DATA = {
      "name": "Fast Feet",
      "cue": "Quick, small steps on the spot, as fast as you can. Mix it up if you like.",
      "reps": "3 × 10 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:58.6",
@@ -572,12 +741,19 @@ window.EXERCISE_DATA = {
    "plan": "Doubles: drives → clears → drops & lifts → smashes → defence to the net → net reactions → serve & return. Singles: swap defence and net reactions for singles net shots. A few rallies of each, swapping roles. Add cross-court shots if you can, and ask for anything you want: it's your knock-up too.",
    "video": "MbmdQh4OPl8",
    "videoTitle": "The Perfect On-Court Warm Up For Badminton Players!",
+   "tags": [
+    "Warm-up"
+   ],
    "exercises": [
     {
      "id": "flat-drives",
      "name": "Flat Drives",
      "cue": "Start with flat drives back and forth to get your timing going and get used to changing grips.",
      "reps": "To start",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "0:30",
@@ -594,6 +770,10 @@ window.EXERCISE_DATA = {
      "name": "Clears",
      "cue": "A few clears end to end. You only need a handful.",
      "reps": "A few",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "0:43.4",
@@ -610,6 +790,10 @@ window.EXERCISE_DATA = {
      "name": "Drops & Lifts",
      "cue": "One player drops, varying pace and direction; the other lifts, focusing on length. Get a feel for the shuttle speed. Swap after a few rallies, and keep both players moving.",
      "reps": "A few rallies each way",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "0:48.1",
@@ -630,6 +814,10 @@ window.EXERCISE_DATA = {
      "name": "Smash & Re-Lift / Lay-Off",
      "cue": "Smash and have your partner re-lift. For a harder warm-up, smash then follow in to a mid-court lay-off. Swap round.",
      "reps": "A few each",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "1:43",
@@ -646,6 +834,10 @@ window.EXERCISE_DATA = {
      "name": "Smash, Block, Lift",
      "cue": "Short on time? Smash, block, lift, repeat, so both players get to smash.",
      "reps": "Continuous",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "1:56.7",
@@ -662,6 +854,10 @@ window.EXERCISE_DATA = {
      "name": "Slice & Push (Singles)",
      "cue": "Singles option: play a slice, then move to the service line to push the next shot, or lift it if you both want to work.",
      "reps": "A few each",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:08.2",
@@ -678,6 +874,10 @@ window.EXERCISE_DATA = {
      "name": "Defence to the Net",
      "cue": "Defend the attack and work your way forward to the net to get your defence and reactions going. Essential for doubles; beginners can skip it for now.",
      "reps": "A few rallies each",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:22.9",
@@ -694,6 +894,10 @@ window.EXERCISE_DATA = {
      "name": "Net Reactions (Doubles)",
      "cue": "Both on the service line, hitting fast and semi-cooperatively: fast eyes, fast grip changes. Add some softer net shots for touch.",
      "reps": "A few rallies",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:43.8",
@@ -714,6 +918,10 @@ window.EXERCISE_DATA = {
      "name": "Net Shots (Singles)",
      "cue": "Singles net shots, getting comfortable with the feel of the shuttle on the strings.",
      "reps": "A few rallies",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "3:01.7",
@@ -730,6 +938,10 @@ window.EXERCISE_DATA = {
      "name": "Cross-Court Shots",
      "cue": "Use a full court if you can (or add a few cross-courts at the end of a half-court knock-up) so they aren't new in the match.",
      "reps": "A few",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "3:40",
@@ -746,6 +958,10 @@ window.EXERCISE_DATA = {
      "name": "Serve & Return",
      "cue": "Finish with serves and returns so you're confident in them before the first point.",
      "reps": "A few each",
+     "tags": [
+      "Court",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "3:52.5",
@@ -766,12 +982,19 @@ window.EXERCISE_DATA = {
    "plan": "12 reps of each × 3 sets. As a pre-match warm-up, only 4–6 reps each.",
    "video": "0hHNet25ddI",
    "videoTitle": "How To Improve LEG STRENGTH + EXPLOSIVE POWER For Badminton Players",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "180-jumps",
      "name": "180° Jumps",
      "cue": "Racket in hand, jump and turn 180° in the air. Builds take-off for overhead shots.",
      "reps": "12 reps",
+     "tags": [
+      "Small space",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "0:48",
@@ -788,6 +1011,10 @@ window.EXERCISE_DATA = {
      "name": "Lateral Lunge + Split Step",
      "cue": "Lunge wide to one side, push back through a split step (knees stay soft), lunge to the other side.",
      "reps": "12 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:23",
@@ -804,6 +1031,10 @@ window.EXERCISE_DATA = {
      "name": "Split Squat Jumps",
      "cue": "Start in a lunge, knee over ankle. Jump with both legs, land solid, rebound. Core engaged, back straight.",
      "reps": "12 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:10",
@@ -820,6 +1051,10 @@ window.EXERCISE_DATA = {
      "name": "Jump Out – Jump Out",
      "cue": "Repeated explosive jump-outs to each side. Builds power and endurance for attacking and interceptions.",
      "reps": "12 reps",
+     "tags": [
+      "Large space",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "3:28",
@@ -836,6 +1071,10 @@ window.EXERCISE_DATA = {
      "name": "Net Kill Jumps",
      "cue": "From the centre, jump forward landing on the racket leg, recover, then jump to the backhand side. Chest up.",
      "reps": "12 reps",
+     "tags": [
+      "Large space",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "4:27",
@@ -852,6 +1091,10 @@ window.EXERCISE_DATA = {
      "name": "Double-Footed Calf Jumps",
      "cue": "Stay on your toes: maximum height, minimum ground contact. Heels never touch.",
      "reps": "12 reps",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "5:22",
@@ -872,12 +1115,19 @@ window.EXERCISE_DATA = {
    "plan": "Level 1: 6 reps · Level 2: 8 reps · Level 3: 10 reps of each, 3 rounds.",
    "video": "kResP-y9YMU",
    "videoTitle": "6 CORE EXERCISES TO IMPROVE YOUR BADMINTON",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "shoulder-taps",
      "name": "Plank Shoulder Taps",
      "cue": "High plank, feet wide, hands shoulder-width. Slowly tap the opposite shoulder without rocking the hips.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:13",
@@ -894,6 +1144,10 @@ window.EXERCISE_DATA = {
      "name": "Sit-Up & Twist",
      "cue": "Racket arm straight overhead. Sit up and rotate, like the rotation in a smash.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:40",
@@ -910,6 +1164,10 @@ window.EXERCISE_DATA = {
      "name": "Side Plank Rotation",
      "cue": "Side plank on the elbow. Reach the top arm to the sky, then thread it under as far as you can.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:26",
@@ -926,6 +1184,10 @@ window.EXERCISE_DATA = {
      "name": "Explosive V-Sits",
      "cue": "Lie flat, then explode up to touch your ankles with straight legs.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:15",
@@ -942,6 +1204,10 @@ window.EXERCISE_DATA = {
      "name": "Russian Twists",
      "cue": "Feet up, tap down to each side, nice and slow.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:45",
@@ -958,6 +1224,10 @@ window.EXERCISE_DATA = {
      "name": "Double Leg Lowers",
      "cue": "Legs up, lower them for a slow 3-count. Keep the lower back pressed into the floor. Bend the knees to make it easier.",
      "reps": "6 / 8 / 10",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:15",
@@ -978,12 +1248,19 @@ window.EXERCISE_DATA = {
    "plan": "Reps shown as Beginner / Intermediate / Advanced. 3 rounds, no rest between exercises, 2 min rest between rounds. 10–15 min total.",
    "video": "wp2G1J0K4YU",
    "videoTitle": "Badminton Core Workout - Follow Along with NO Equipment Needed!",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "sit-up-twist",
      "name": "Sit-Up & Twist",
      "cue": "Racket arm up in the air, rotate to one side at the top of the sit-up.",
      "reps": "6 / 9 / 12",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:10",
@@ -1000,6 +1277,10 @@ window.EXERCISE_DATA = {
      "name": "Single-Leg V-Sits",
      "cue": "Arms overhead. Lift chest and one leg together, touch in the middle. Alternate legs.",
      "reps": "6 / 9 / 12",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:39",
@@ -1016,6 +1297,10 @@ window.EXERCISE_DATA = {
      "name": "Hollow Rocks",
      "cue": "Arms overhead, feet just off the floor, body straight. Rock forwards and back.",
      "reps": "6 / 9 / 12",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:06",
@@ -1032,6 +1317,10 @@ window.EXERCISE_DATA = {
      "name": "Bicycles",
      "cue": "Hands behind head, knees and feet up. Elbow to opposite knee, alternating.",
      "reps": "6 / 9 / 12",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:36",
@@ -1048,6 +1337,10 @@ window.EXERCISE_DATA = {
      "name": "Seated Knee Tucks",
      "cue": "Sit back with feet off the ground. Extend the legs out, then tuck them in.",
      "reps": "8 / 12 / 16",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:12",
@@ -1064,6 +1357,10 @@ window.EXERCISE_DATA = {
      "name": "Russian Twists",
      "cue": "Feet off the floor, twist slowly side to side, working the obliques.",
      "reps": "10 / 16 / 22",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:42",
@@ -1080,6 +1377,10 @@ window.EXERCISE_DATA = {
      "name": "Flutter Kicks",
      "cue": "Back pressed into the floor, small alternating kicks. One left + one right = 1 rep.",
      "reps": "10 / 20 / 30",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:14",
@@ -1096,6 +1397,10 @@ window.EXERCISE_DATA = {
      "name": "Finisher: Rope Pull",
      "cue": "Sit back holding an imaginary rope. Lower and raise your body on \"down one / up one\" calls.",
      "reps": "1 min",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "12:41",
@@ -1116,12 +1421,20 @@ window.EXERCISE_DATA = {
    "plan": "New to weights? Start light and focus on technique.",
    "video": "F7OhhGe107Q",
    "videoTitle": "Improve Your Badminton Fitness In 2026!",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "lunge-press",
      "name": "Lunge & Press",
      "cue": "Cable at chest height (or a theraband/dumbbell). Hold a lunge and press straight out from the chest. Activates the core.",
      "reps": "8 each leg",
+     "tags": [
+      "Small space",
+      "Gym equipment",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "0:45",
@@ -1138,6 +1451,10 @@ window.EXERCISE_DATA = {
      "name": "Single-Leg Weight Transfer",
      "cue": "Stand on one leg. Take the dumbbell out to the side, bring it to the middle, swap hands, out to the other side.",
      "reps": "10 transfers each leg",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "1:27",
@@ -1168,6 +1485,10 @@ window.EXERCISE_DATA = {
       ]
      ],
      "reps": "Reps not stated",
+     "tags": [
+      "Large space",
+      "No equipment"
+     ],
      "start": 197,
      "duration": 16.7,
      "clip": "clips/gym/skater-tuck.mp4",
@@ -1178,6 +1499,10 @@ window.EXERCISE_DATA = {
      "name": "Dumbbell Badminton Lunges",
      "cue": "Diagonal lunges holding a dumbbell in each hand. Fast in and out, but controlled. Do both legs.",
      "reps": "8–16 each leg",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "5:26",
@@ -1194,6 +1519,10 @@ window.EXERCISE_DATA = {
      "name": "Dumbbell Row",
      "cue": "One knee on a bench. Pull up by squeezing the shoulder blade, not just the arm. Form over weight.",
      "reps": "8–16 each arm",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "6:46",
@@ -1214,12 +1543,19 @@ window.EXERCISE_DATA = {
    "plan": "No reps given: they depend on your fitness and goal. More reps and sets for muscular endurance, fewer for explosive power. New to weights? Start light and get the technique right first.",
    "video": "U-HFmu4Nm04",
    "videoTitle": "Weights Training for Badminton Players",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "barbell-lunges",
      "name": "Barbell Lunges",
      "cue": "Barbell on your back, alternating legs. Keep the knee in line with the front foot (don't let it collapse) and power out of the bottom of the lunge explosively. The barbell forces good posture and core engagement.",
      "reps": "Reps not stated",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "1:07.3",
@@ -1240,6 +1576,10 @@ window.EXERCISE_DATA = {
      "name": "Med Ball Slams",
      "cue": "Rise onto your toes and use everything, especially shoulders and core, to slam the med ball into the ground.",
      "reps": "Reps not stated",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "1:44.5",
@@ -1256,6 +1596,10 @@ window.EXERCISE_DATA = {
      "name": "Rotational Med Ball Throws",
      "cue": "Side-on to a wall. Keep the hips facing forwards and rotate the core and shoulders to throw the ball into the wall. Builds rotational power for a bigger smash: don't just use your legs.",
      "reps": "Reps not stated",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "2:08.5",
@@ -1272,6 +1616,10 @@ window.EXERCISE_DATA = {
      "name": "Step-Up & Dumbbell Press",
      "cue": "Explode off the box with leg and glute power, driving the hips forward, then use that momentum to press the dumbbell overhead with the arm opposite the driving leg. Strengthens the posterior chain; the core stabilises.",
      "reps": "Reps not stated",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "2:32.1",
@@ -1292,6 +1640,10 @@ window.EXERCISE_DATA = {
      "name": "Single-Arm Dumbbell Row",
      "cue": "Support yourself with your free hand. Pull the weight up using the back of the shoulder, not the bicep or tricep. Helps decelerate overhead shots and powers the backhand.",
      "reps": "Reps not stated",
+     "tags": [
+      "Gym",
+      "Gym equipment"
+     ],
      "segments": [
       [
        "3:07",
@@ -1319,6 +1671,12 @@ window.EXERCISE_DATA = {
      "name": "Lunges (Partner Behind)",
      "cue": "Band around the waist, partner behind. Lunge to each corner against the resistance. Builds explosive speed.",
      "reps": "5 each side",
+     "tags": [
+      "Exercise",
+      "Large space",
+      "Minimal equipment",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "0:56",
@@ -1336,6 +1694,12 @@ window.EXERCISE_DATA = {
      "name": "Lunges (Partner in Front)",
      "cue": "Partner in front pulls you forward. Control the lunge and recovery. Trains deceleration and posture.",
      "reps": "5 each side",
+     "tags": [
+      "Exercise",
+      "Large space",
+      "Minimal equipment",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "1:44",
@@ -1353,6 +1717,12 @@ window.EXERCISE_DATA = {
      "name": "Jump Outs (Resisted)",
      "cue": "Partner holds the band at an angle. Split step and a short, explosive jump out, no chassé.",
      "reps": "5 each side",
+     "tags": [
+      "Exercise",
+      "Large space",
+      "Minimal equipment",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:08",
@@ -1370,6 +1740,12 @@ window.EXERCISE_DATA = {
      "name": "Jump Outs (Pulled)",
      "cue": "Partner pulls in the direction of travel. Trains landing and getting back into court.",
      "reps": "5 each side",
+     "tags": [
+      "Exercise",
+      "Large space",
+      "Minimal equipment",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:30.5",
@@ -1387,6 +1763,12 @@ window.EXERCISE_DATA = {
      "name": "Mini-Band Short Movements",
      "cue": "Small band around the knees. Short one- or two-step movements to the corners, keeping tension in the band.",
      "reps": "10",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "2:51",
@@ -1404,6 +1786,11 @@ window.EXERCISE_DATA = {
      "name": "Resisted Defence",
      "cue": "Band at waist height. Practise defence: elbow out, no floppy wrist.",
      "reps": "40 s",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "3:31",
@@ -1421,6 +1808,11 @@ window.EXERCISE_DATA = {
      "name": "Shoulder Activation",
      "cue": "Small band around the wrists. Small continuous movements from low up to above your head.",
      "reps": "5 complete movements",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "3:56",
@@ -1438,6 +1830,11 @@ window.EXERCISE_DATA = {
      "name": "External Rotations",
      "cue": "Band at waist height, scapula back, elbow tucked in. Controlled rotations out to the side.",
      "reps": "10",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "4:22",
@@ -1455,6 +1852,11 @@ window.EXERCISE_DATA = {
      "name": "Overhead Rotations",
      "cue": "Band at shoulder height, elbow at 90°, scapula back. Rotate forwards. Smash power and endurance.",
      "reps": "10",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "4:54",
@@ -1472,6 +1874,11 @@ window.EXERCISE_DATA = {
      "name": "Overhead Rotations 2",
      "cue": "Same set-up, rotating the other way. Targets the back of the shoulder for smash deceleration.",
      "reps": "10",
+     "tags": [
+      "Exercise",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "5:13",
@@ -1489,6 +1896,11 @@ window.EXERCISE_DATA = {
      "name": "Hamstring Stretch",
      "cue": "Lying on your back, band around the foot, straighten the leg and ease further as you go.",
      "reps": "40 s",
+     "tags": [
+      "Stretch",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "6:03",
@@ -1506,6 +1918,11 @@ window.EXERCISE_DATA = {
      "name": "Quad Stretch",
      "cue": "Lying on your front, band around the foot, pull over. Push the hip into the floor.",
      "reps": "40 s",
+     "tags": [
+      "Stretch",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "6:18",
@@ -1523,6 +1940,11 @@ window.EXERCISE_DATA = {
      "name": "Lat Stretch",
      "cue": "Band tied at chest height. Lean back into the lat; bring the opposite leg forward to increase it.",
      "reps": "40 s",
+     "tags": [
+      "Stretch",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "6:31",
@@ -1540,6 +1962,11 @@ window.EXERCISE_DATA = {
      "name": "Pectoral Stretch",
      "cue": "Keep the arm straight and turn away until you feel it through the bicep and pec.",
      "reps": "40 s",
+     "tags": [
+      "Stretch",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "6:44",
@@ -1557,6 +1984,11 @@ window.EXERCISE_DATA = {
      "name": "Chest & Shoulders",
      "cue": "Hold the band wide, arms straight, take it up and over your head. Hands closer = harder.",
      "reps": "5 rotations",
+     "tags": [
+      "Stretch",
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "6:57",
@@ -1577,6 +2009,9 @@ window.EXERCISE_DATA = {
    "plan": "3 rounds of each. No theraband? Do exercises 2 and 3 holding a tin of beans or similar. Exercises 5 and 6 use a light weight in each hand, e.g. two tins of beans (just under 1 kg).",
    "video": "avLKEV7xOjM",
    "videoTitle": "Shoulder Strengthening Exercises for Badminton | 'At Home Badminton Training'",
+   "tags": [
+    "Exercise"
+   ],
    "exercises": [
     {
      "id": "forward-rotations",
@@ -1584,6 +2019,10 @@ window.EXERCISE_DATA = {
      "name": "Overhead Rotations (Forward)",
      "cue": "Band anchored behind you. Set the scapula back, elbow at 90° and shoulder height, and pull the hand forward until it's in line with the elbow.",
      "reps": "15 reps",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "1:10",
@@ -1601,6 +2040,10 @@ window.EXERCISE_DATA = {
      "name": "External Rotations",
      "cue": "Elbow tucked in at your side, scapula set back. Rotate the hand out to the side. Works the rotator cuff.",
      "reps": "15 reps",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "1:29",
@@ -1618,6 +2061,10 @@ window.EXERCISE_DATA = {
      "name": "Overhead Rotations (Backward)",
      "cue": "Face the anchor, elbow at 90°, and bring the hand back. Works the back of the shoulder: overhead backhand power and slowing down overhead forehands.",
      "reps": "15 reps",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "2:00",
@@ -1635,6 +2082,10 @@ window.EXERCISE_DATA = {
      "name": "Resisted Defence",
      "cue": "Band at waist height. Practise defence swings against the resistance, keeping the elbow out. Do plenty to get the burn going.",
      "reps": "40 reps",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "2:24",
@@ -1652,6 +2103,10 @@ window.EXERCISE_DATA = {
      "name": "Arm Flutters",
      "cue": "Lie on your front, arms back in line with your body, a light weight in each hand. Lift the shoulder blades, set the scapula back and do quick flutters. Cut the reps if your form slips.",
      "reps": "40 reps",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "3:17",
@@ -1669,6 +2124,10 @@ window.EXERCISE_DATA = {
      "name": "Arm Circles",
      "cue": "Arms out straight to the sides, light weight in each hand, shoulder blades squeezed back. Small circles forwards, then the same time backwards.",
      "reps": "30 s each way",
+     "tags": [
+      "Small space",
+      "Minimal equipment"
+     ],
      "segments": [
       [
        "4:11",
@@ -1686,6 +2145,10 @@ window.EXERCISE_DATA = {
      "name": "Frog Hold",
      "cue": "Low squat, hands shoulder-width apart, knees pressed into your triceps. Rock forward until your weight is on your hands and your feet lift. Can't lift yet? Practise the balance with your feet down.",
      "reps": "20–30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:45",
@@ -1707,6 +2170,10 @@ window.EXERCISE_DATA = {
      "name": "Shuttle Throws",
      "cue": "Side-on as if about to hit an overhead, then throw the shuttle. Conditions the shoulder for overhead hitting; beginners can use it to learn rotation and weight transfer.",
      "reps": "15 reps",
+     "tags": [
+      "Large space",
+      "Racket and/or shuttle"
+     ],
      "segments": [
       [
        "5:33",
@@ -1727,12 +2194,19 @@ window.EXERCISE_DATA = {
    "plan": "Hold each stretch 30–40 s. About 10 minutes after every session; repeat any area that feels extra stiff.",
    "video": "h0csWVuBrUY",
    "videoTitle": "6 Stretches ALL Badminton Players MUST DO!",
+   "tags": [
+    "Stretch"
+   ],
    "exercises": [
     {
      "id": "lower-back",
      "name": "Lower Back Rotation",
      "cue": "Lie on your back, bring one knee across your chest and gently pull it to the floor. Look the other way.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "0:59",
@@ -1749,6 +2223,10 @@ window.EXERCISE_DATA = {
      "name": "Pigeon Stretch (Glutes & Hips)",
      "cue": "Front and back legs at right angles; lean over the front leg. To advance, straighten the back leg, square the hips and lean down.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:28",
@@ -1769,6 +2247,10 @@ window.EXERCISE_DATA = {
      "name": "Quad Stretch",
      "cue": "Lying down, gently pull your foot to your glute. Can't reach? Use a towel.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:28",
@@ -1785,6 +2267,10 @@ window.EXERCISE_DATA = {
      "name": "Active Hamstring Stretch",
      "cue": "Lie down, one leg up, hands behind the thigh. Bend and straighten, drawing the leg further back each time.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:53",
@@ -1801,6 +2287,10 @@ window.EXERCISE_DATA = {
      "name": "Down-Dog Calf Walk",
      "cue": "Downward dog, walking the calves out alternately. Also stretches the hamstrings.",
      "reps": "30–40 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:47.5",
@@ -1817,6 +2307,10 @@ window.EXERCISE_DATA = {
      "name": "Shoulder 3-in-1",
      "cue": "From child's pose: (1) lean into one shoulder for the lat, (2) bring the arm round, thumb and finger down for pec & bicep, (3) thread the arm through for the back of the shoulder. 10 s each.",
      "reps": "10 s × 3 positions",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:29",
@@ -1845,12 +2339,19 @@ window.EXERCISE_DATA = {
    "plan": "Hold each stretch 30 s (each side where there are two) and keep breathing. Feel a good stretch but never stretch into pain. Repeat any tight areas afterwards.",
    "video": "0kuXTh9foT0",
    "videoTitle": "15 Minute Stretching Routine For Badminton Players (Follow Along)",
+   "tags": [
+    "Stretch"
+   ],
    "exercises": [
     {
      "id": "neck",
      "name": "Neck Stretch",
      "cue": "Sitting tall, extend one arm out, put the other hand on top of your head and slowly pull it down until you feel it along the side of the neck.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "0:23",
@@ -1867,6 +2368,10 @@ window.EXERCISE_DATA = {
      "name": "Lat Stretch",
      "cue": "On hands and knees, keep your bum in the air and sink your chest towards the floor, arms reaching forward. Lean into the tighter side (often the racket arm).",
      "reps": "30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:41",
@@ -1883,6 +2388,10 @@ window.EXERCISE_DATA = {
      "name": "Pec & Bicep Stretch",
      "cue": "On hands and knees, take one arm out to the side and lean into it until you feel it in the bicep and chest. Twist your body away to go deeper.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:20",
@@ -1899,6 +2408,10 @@ window.EXERCISE_DATA = {
      "name": "Thread the Needle",
      "cue": "On hands and knees, thread one arm under your body, palm up, and drop down for 1–2 s (back of the shoulder). Then rotate it up to the ceiling for 1–2 s. Keep repeating.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "4:30",
@@ -1915,6 +2428,10 @@ window.EXERCISE_DATA = {
      "name": "Lying Quad Stretch",
      "cue": "Lie on your front, take your foot in the same-side hand and bring it towards your glute.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "5:14",
@@ -1931,6 +2448,10 @@ window.EXERCISE_DATA = {
      "name": "Lower Back Rotation",
      "cue": "On your back, bring one knee across your chest and gently pull it down with the opposite hand. Look the other way to increase the stretch.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "6:33",
@@ -1947,6 +2468,10 @@ window.EXERCISE_DATA = {
      "name": "Straddle Hamstring Stretch",
      "cue": "Sit tall with your legs straight out wide, then walk your hands forwards until you feel a good stretch.",
      "reps": "30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "8:01",
@@ -1963,6 +2488,10 @@ window.EXERCISE_DATA = {
      "name": "Seated Glute Stretch (90/90)",
      "cue": "Sitting tall, bend both knees to one side so front and back legs are at right angles. Lean over the front knee, chest towards the floor.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "8:43",
@@ -1983,6 +2512,10 @@ window.EXERCISE_DATA = {
      "name": "Lying Figure-4 Glute Stretch",
      "cue": "Lie down with heels close to your bum and cross one ankle over the other knee. To go deeper, grab behind the supporting thigh and pull it towards your chest.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "10:08",
@@ -1999,6 +2532,10 @@ window.EXERCISE_DATA = {
      "name": "Pike Calf & Achilles Stretch",
      "cue": "In a pike with your heels off the floor, slowly lower one heel to the ground, bring it back up and switch legs.",
      "reps": "30 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "11:25",
@@ -2015,6 +2552,10 @@ window.EXERCISE_DATA = {
      "name": "Deep Lunge Hip Opener",
      "cue": "Deep lunge with the back knee down. Put the same-side hand inside your front foot and move the front knee outward to sink in. Drop onto your elbows to go deeper.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "12:11",
@@ -2031,6 +2572,10 @@ window.EXERCISE_DATA = {
      "name": "Kneeling Hip Flexor Stretch",
      "cue": "From the lunge, raise your torso, push the back-leg hip forwards and reach that arm over your head. Great if you sit a lot.",
      "reps": "30 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "14:20",
@@ -2051,12 +2596,19 @@ window.EXERCISE_DATA = {
    "plan": "1) Light jog for a couple of minutes to bring your heart rate down. 2) These six stretches, 30–40 s each (about 7 minutes). 3) Massage tight areas (foam roller, massage ball or massage gun on shoulders, neck, quads, calves), rehydrate, and refuel within 30 minutes, e.g. a banana.",
    "video": "YH8Ihl1P9w0",
    "videoTitle": "The Perfect Badminton Cool Down",
+   "tags": [
+    "Stretch"
+   ],
    "exercises": [
     {
      "id": "lower-back",
      "name": "Lower Back Rotation",
      "cue": "Lie on your back, bring one knee up and across your chest and gently pull it towards the floor with the opposite hand.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:06",
@@ -2073,6 +2625,10 @@ window.EXERCISE_DATA = {
      "name": "Pigeon Stretch (Glutes & Hips)",
      "cue": "Sit with front and back legs both at right angles and lean over the front leg. To advance, straighten the back leg, square your hips and lean over and down.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "1:35",
@@ -2089,6 +2645,10 @@ window.EXERCISE_DATA = {
      "name": "Quad Stretch",
      "cue": "Lying down, gently pull your foot towards your glute. Can't reach? Wrap a towel around it.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:09.4",
@@ -2105,6 +2665,10 @@ window.EXERCISE_DATA = {
      "name": "Hamstring Stretch",
      "cue": "On your back, one leg in the air, interlock your hands behind it and pull it gently towards you. Or have a partner hold it, or rest it on a door frame or post.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:17.8",
@@ -2121,6 +2685,10 @@ window.EXERCISE_DATA = {
      "name": "Down-Dog Calf Stretch",
      "cue": "In downward dog, sit into the stretch on one calf, then change to the other side.",
      "reps": "30–40 s",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "2:39",
@@ -2137,6 +2705,10 @@ window.EXERCISE_DATA = {
      "name": "Shoulder 3-in-1",
      "cue": "From child's pose: (1) lean into one shoulder for the lat, (2) bring the arm round, thumb and index finger on the floor, for pec & bicep, (3) bring the arm through for the back of the shoulder.",
      "reps": "30–40 s each side",
+     "tags": [
+      "Small space",
+      "No equipment"
+     ],
      "segments": [
       [
        "3:12",

@@ -31,17 +31,22 @@
 
   nav.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent);
             backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  nav.bar .wrap { display: flex; gap: 10px; align-items: center; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
-  .chips { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 auto; }
+  nav.bar .wrap { display: flex; gap: 12px; align-items: flex-start; padding-top: 10px; padding-bottom: 10px; }
+  .chips { display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; min-width: 0; }
+  .menu { flex: none; display: flex; align-items: center; gap: 8px; min-width: 34px; height: 34px; padding: 0 8px; max-width: 100%;
+          border: 0; border-radius: 10px; background: var(--chip); color: var(--ink); font: inherit; font-size: 13.5px; cursor: pointer; }
+  .menu svg { flex: none; width: 18px; height: 18px; }
+  .menu .fsum { display: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  nav.bar.collapsed .chips { display: none; }
+  nav.bar.collapsed .menu { padding: 0 12px 0 8px; min-width: 0; }
+  nav.bar.collapsed .menu .fsum { display: block; }
+  .fgroup { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .flabel { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); min-width: 92px; }
   .chip { border: 0; background: var(--chip); color: var(--ink); padding: 6px 12px; border-radius: 999px;
           font: inherit; font-size: 13.5px; cursor: pointer; white-space: nowrap; }
   .chip .n { color: var(--muted); margin-left: 4px; font-size: 12px; }
   .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
   .chip[aria-pressed="true"] .n { color: inherit; opacity: .7; }
-  .tools { display: flex; gap: 8px; align-items: center; }
-  input[type=search] { font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line);
-                       background: var(--surface); color: var(--ink); width: 200px; }
-  .toggle { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
 
   section.cat { padding: 28px 0 8px; }
   section.cat[hidden] { display: none; }
@@ -71,6 +76,12 @@
   .cue { margin: 0; color: var(--muted); font-size: 14px; flex: 1; }
   .orig { font-size: 12.5px; color: var(--muted); text-decoration: none; align-self: flex-start; }
   .orig:hover { color: var(--accent); text-decoration: underline; }
+  .foot { display: flex; justify-content: space-between; align-items: center; gap: 6px 8px; flex-wrap: wrap; }
+  .tags { display: flex; gap: 4px; flex-wrap: wrap; }
+  .tag { border: 0; font: inherit; font-size: 11.5px; padding: 1px 8px; border-radius: 999px;
+         background: var(--chip); color: var(--muted); cursor: pointer; white-space: nowrap; }
+  .tag:hover { color: var(--ink); }
+  .tag[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
   .empty { padding: 40px 0; color: var(--muted); text-align: center; }
 
   footer { color: var(--muted); font-size: 13px; padding: 30px 0 50px; border-top: 1px solid var(--line); margin-top: 30px; }
@@ -82,16 +93,25 @@
   .viewer .meta { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; margin-top: 12px; flex-wrap: wrap; }
   .viewer h4 { margin: 0 0 4px; font-size: 20px; }
   .viewer .vcue { margin: 0; color: #c9cacc; max-width: 70ch; }
+  .vtags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+  .vtags:empty { display: none; }
+  .vtags span { font-size: 11.5px; padding: 1px 8px; border-radius: 999px; background: #2a2c30; color: #c9cacc; }
   .viewer .vcat { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: #9a9ca1; margin-bottom: 4px; }
-  .vbtns { display: flex; gap: 6px; flex-wrap: wrap; }
+  .vbtns { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
   .vbtns button, .vbtns a { font: inherit; font-size: 13px; background: #2a2c30; color: #fff; border: 0; padding: 7px 12px;
                             border-radius: 8px; cursor: pointer; text-decoration: none; }
-  .vbtns button[aria-pressed="true"] { background: #fff; color: #111; }
   .vbtns button:hover, .vbtns a:hover { background: #3a3d42; }
-  .vbtns button[aria-pressed="true"]:hover { background: #fff; }
-  .close { position: absolute; top: -6px; right: 0; transform: translateY(-100%); background: none; border: 0; color: #fff;
+  .vstage { position: relative; }
+  #vnext { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); font: inherit; font-size: 24px; font-weight: 700;
+           padding: 20px 36px; border: 0; border-radius: 14px; background: rgba(255,255,255,.92); color: #111; cursor: pointer;
+           box-shadow: 0 6px 24px rgba(0,0,0,.45); }
+  #vnext:hover { background: #fff; }
+  .close { position: absolute; top: 0; right: 0; background: none; border: 0; color: #fff;
            font-size: 28px; cursor: pointer; line-height: 1; padding: 4px 8px; }
-  .viewer { position: relative; padding-top: 34px; }
+  .viewer { position: relative; padding-top: 42px; outline: none; }
+  .vclock { position: absolute; top: 12px; right: 12px; padding: 6px 14px; border-radius: 12px; pointer-events: none;
+            background: rgba(0,0,0,.55); color: #fff; font-size: clamp(30px, 6vw, 56px); font-weight: 700; line-height: 1.1;
+            font-variant-numeric: tabular-nums; letter-spacing: .02em; text-shadow: 0 2px 8px rgba(0,0,0,.5); }
   .hint { font-size: 12px; color: #8b8d92; margin-top: 10px; }
 </style>
 </head>
@@ -104,18 +124,18 @@
   </div>
 </header>
 
-<nav class="bar" aria-label="Categories">
+<nav class="bar" aria-label="Filters">
   <div class="wrap">
+    <button class="menu" id="menu" aria-expanded="true" aria-controls="chips" aria-label="Filters">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span class="fsum" id="fsum">Filters</span>
+    </button>
     <div class="chips" id="chips"></div>
-    <div class="tools">
-      <input type="search" id="q" placeholder="Search exercises…" aria-label="Search exercises">
-      <label class="toggle"><input type="checkbox" id="autoplay" checked> Autoplay</label>
-    </div>
   </div>
 </nav>
 
 <main class="wrap" id="main"></main>
-<p class="wrap empty" id="empty" hidden>No exercises match your search.</p>
+<p class="wrap empty" id="empty" hidden>No exercises match these filters.</p>
 
 <footer>
   <div class="wrap">
@@ -125,25 +145,26 @@
 </footer>
 
 <dialog id="viewer" aria-label="Exercise viewer">
-  <div class="viewer">
+  <div class="viewer" id="vbox" tabindex="-1">
     <button class="close" id="vclose" aria-label="Close">×</button>
-    <video id="vvideo" controls loop muted playsinline></video>
+    <div class="vstage">
+      <video id="vvideo" controls loop muted playsinline></video>
+      <div class="vclock" id="vclock" role="timer" aria-label="Current time"></div>
+      <button id="vnext" aria-label="Next exercise">Next →</button>
+    </div>
     <div class="meta">
       <div>
         <div class="vcat" id="vcat"></div>
         <h4 id="vtitle"></h4>
         <p class="vcue" id="vcue"></p>
+        <div class="vtags" id="vtags"></div>
       </div>
       <div class="vbtns">
         <button id="vprev" aria-label="Previous exercise">← Prev</button>
-        <button id="vnext" aria-label="Next exercise">Next →</button>
-        <button data-speed="0.5">0.5×</button>
-        <button data-speed="0.75">0.75×</button>
-        <button data-speed="1" aria-pressed="true">1×</button>
         <a id="vorig" target="_blank" rel="noopener">Original ↗</a>
       </div>
     </div>
-    <div class="hint">← / → to switch exercise · Space to pause · Esc to close</div>
+    <div class="hint">Enter, Space or → for the next exercise · ← for the previous · Esc to close</div>
   </div>
 </dialog>
 
@@ -161,6 +182,19 @@
   const chips = document.getElementById("chips");
   let total = 0;
 
+  // Filter groups come from data.filters (Space, Equipment…); a tag listed in none of them goes in "Other".
+  // A category's tags apply to all its exercises, plus any on the exercise itself.
+  const tagsOf = (cat, ex) => [...new Set([...(cat.tags || []), ...(ex.tags || [])])];
+  const groups = (data.filters || []).map(f => ({ name: f.name, multi: !!f.multi, tags: [...f.tags], sel: new Set() }));
+  const groupOf = new Map(groups.flatMap(g => g.tags.map(t => [t, g])));
+  for (const cat of data.categories) for (const ex of cat.exercises) for (const t of tagsOf(cat, ex)) {
+    if (groupOf.has(t)) continue;
+    let other = groups.find(g => g.name === "Other");
+    if (!other) groups.push(other = { name: "Other", multi: false, tags: [], sel: new Set() });
+    other.tags.push(t); groupOf.set(t, other);
+  }
+  const tagOrder = new Map(groups.flatMap(g => g.tags).map((t, i) => [t, i]));
+
   // Build sections and cards
   for (const cat of data.categories) {
     const sec = el("section", "cat"); sec.id = cat.key; sec.dataset.key = cat.key;
@@ -176,11 +210,11 @@
     let group = null;
     cat.exercises.forEach((ex, i) => {
       if (ex.group && ex.group !== group) { group = ex.group; grid.append(el("h3", "group", group)); }
-      const item = { ...ex, cat, index: i };
+      const tags = tagsOf(cat, ex).sort((a, b) => tagOrder.get(a) - tagOrder.get(b));
+      const item = { ...ex, cat, index: i, tags };
       flat.push(item);
 
       const card = el("article", "card");
-      card.dataset.search = `${ex.name} ${ex.cue} ${cat.title} ${ex.group || ""}`.toLowerCase();
       const media = el("div", "media");
       media.title = "Open larger";
       const v = document.createElement("video");
@@ -196,7 +230,18 @@
       if (ex.reps) row.append(el("span", "reps", ex.reps));
       const link = el("a", "orig", `▶ Original at ${fmt(ex.start)}`);
       link.href = ytLink(cat.video, ex.start); link.target = "_blank"; link.rel = "noopener";
-      body.append(row, el("p", "cue", ex.cue), link);
+      const foot = el("div", "foot");
+      foot.append(link);
+      if (tags.length) {
+        const tg = el("div", "tags");
+        for (const t of tags) {
+          const b = el("button", "tag", t);
+          b.dataset.tag = t; b.title = `Show only ${t}`; b.setAttribute("aria-pressed", "false");
+          tg.append(b);
+        }
+        foot.append(tg);
+      }
+      body.append(row, el("p", "cue", ex.cue), foot);
       card.append(media, body);
       grid.append(card);
       item.card = card;
@@ -204,101 +249,141 @@
     sec.append(grid);
     main.append(sec);
     total += cat.exercises.length;
-
-    const chip = el("button", "chip", cat.title);
-    chip.append(el("span", "n", String(cat.exercises.length)));
-    chip.dataset.key = cat.key; chip.setAttribute("aria-pressed", "false");
-    chips.append(chip);
   }
-  const allChip = el("button", "chip", "All"); allChip.append(el("span", "n", String(total)));
-  allChip.dataset.key = ""; allChip.setAttribute("aria-pressed", "true");
-  chips.prepend(allChip);
+
+  // One row of chips per filter group: "Any", then its tags in the listed order (tags no exercise has are skipped)
+  const tagCounts = new Map();
+  for (const it of flat) for (const t of it.tags) tagCounts.set(t, (tagCounts.get(t) || 0) + 1);
+  for (const g of groups) {
+    const used = g.tags.filter(t => tagCounts.has(t));
+    if (!used.length) continue;
+    const row = el("div", "fgroup");
+    row.setAttribute("role", "group"); row.setAttribute("aria-label", g.name);
+    row.append(el("span", "flabel", g.name));
+    for (const [label, tag, n] of [["Any", "", total], ...used.map(t => [t, t, tagCounts.get(t)])]) {
+      const chip = el("button", "chip", label);
+      chip.append(el("span", "n", String(n)));
+      chip.dataset.group = g.name; chip.dataset.tag = tag;
+      row.append(chip);
+    }
+    chips.append(row);
+  }
   document.getElementById("summary").textContent =
     `${total} exercises across ${data.categories.length} sets: warm-up, legs, core, gym, theraband, shoulder and stretching. ` +
-    `Click any clip to open it larger and slow it down.`;
+    `Click any clip to open it larger.`;
 
   // Play clips only while they're on screen
-  const autoplay = document.getElementById("autoplay");
-  if (reduceMotion) autoplay.checked = false;
-  const visible = new Set();
+  // (if reduced motion is preferred, clips play on hover instead)
+  const autoplay = !reduceMotion;
   const load = v => { if (!v.src) v.src = v.dataset.src; };
   const io = new IntersectionObserver(entries => {
     for (const e of entries) {
       const v = e.target;
-      if (e.isIntersecting) { visible.add(v); if (autoplay.checked) { load(v); v.play().catch(() => {}); } }
-      else { visible.delete(v); v.pause(); }
+      if (e.isIntersecting) { if (autoplay) { load(v); v.play().catch(() => {}); } }
+      else v.pause();
     }
   }, { threshold: 0.35 });
   document.querySelectorAll(".media video").forEach(v => {
     io.observe(v);
-    v.parentElement.addEventListener("mouseenter", () => { if (!autoplay.checked) { load(v); v.play().catch(() => {}); } });
-    v.parentElement.addEventListener("mouseleave", () => { if (!autoplay.checked) v.pause(); });
-  });
-  autoplay.addEventListener("change", () => {
-    for (const v of visible) { if (autoplay.checked) { load(v); v.play().catch(() => {}); } else v.pause(); }
+    v.parentElement.addEventListener("mouseenter", () => { if (!autoplay) { load(v); v.play().catch(() => {}); } });
+    v.parentElement.addEventListener("mouseleave", () => { if (!autoplay) v.pause(); });
   });
 
-  // Filtering: category chips + search
-  let activeKey = "";
-  const q = document.getElementById("q");
+  // Filtering: an exercise shows if, in every group with a selection, it has one of the selected tags
   function applyFilter() {
-    const term = q.value.trim().toLowerCase();
+    const filtering = groups.some(g => g.sel.size);
     let shown = 0;
+    for (const it of flat) {
+      const ok = groups.every(g => !g.sel.size || it.tags.some(t => g.sel.has(t)));
+      it.card.hidden = !ok; if (ok) shown++;
+    }
     document.querySelectorAll("section.cat").forEach(sec => {
-      const inCat = !activeKey || sec.dataset.key === activeKey;
-      let n = 0;
-      sec.querySelectorAll(".card").forEach(c => {
-        const ok = inCat && (!term || c.dataset.search.includes(term));
-        c.hidden = !ok; if (ok) n++;
-      });
-      sec.querySelectorAll("h3.group").forEach(h => h.hidden = !!term);
-      sec.hidden = n === 0; shown += n;
+      sec.hidden = !sec.querySelector(".card:not([hidden])");
+      sec.querySelectorAll("h3.group").forEach(h => h.hidden = filtering);
     });
     document.getElementById("empty").hidden = shown > 0;
   }
-  chips.addEventListener("click", e => {
-    const b = e.target.closest(".chip"); if (!b) return;
-    activeKey = b.dataset.key;
-    chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c === b)));
-    applyFilter();
-    window.scrollTo({ top: document.getElementById("main").offsetTop - 70, behavior: "smooth" });
+  // The ☰ button folds the filter rows away; folded, it lists the active filters. The choice is remembered.
+  const bar = document.querySelector("nav.bar"), menu = document.getElementById("menu"), fsum = document.getElementById("fsum");
+  function setCollapsed(c) { bar.classList.toggle("collapsed", c); menu.setAttribute("aria-expanded", String(!c)); }
+  try { setCollapsed(localStorage.getItem("filtersCollapsed") === "1"); } catch (_) {}
+  menu.addEventListener("click", () => {
+    const c = !bar.classList.contains("collapsed"); setCollapsed(c);
+    try { localStorage.setItem("filtersCollapsed", c ? "1" : "0"); } catch (_) {}
   });
-  q.addEventListener("input", applyFilter);
+  function syncPressed() {
+    const active = groups.flatMap(g => [...g.sel]).sort((a, b) => tagOrder.get(a) - tagOrder.get(b));
+    fsum.textContent = active.length ? `Filters: ${active.join(" · ")}` : "Filters";
+    document.querySelectorAll(".chip, .tag").forEach(b => {
+      const t = b.dataset.tag;
+      const on = t ? groupOf.get(t).sel.has(t) : !groups.find(g => g.name === b.dataset.group).sel.size;
+      b.setAttribute("aria-pressed", String(on));
+    });
+  }
+  // "Any" clears its group. A tag toggles; in a single-choice group (Space) picking one drops the previous one.
+  function pick(group, tag) {
+    const g = tag ? groupOf.get(tag) : groups.find(x => x.name === group);
+    if (!tag) g.sel.clear();
+    else if (g.sel.has(tag)) g.sel.delete(tag);
+    else { if (!g.multi) g.sel.clear(); g.sel.add(tag); }
+    syncPressed(); applyFilter();
+    window.scrollTo({ top: document.getElementById("main").offsetTop - 70, behavior: "smooth" });
+  }
+  syncPressed();
+  chips.addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (b) pick(b.dataset.group, b.dataset.tag);
+  });
+  main.addEventListener("click", e => {
+    const b = e.target.closest(".tag"); if (b) pick(null, b.dataset.tag);
+  });
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 
   // Viewer
   const dlg = document.getElementById("viewer");
   const vv = document.getElementById("vvideo");
-  let cur = -1, speed = 1;
+  let cur = -1;
   const visibleItems = () => flat.filter(it => !it.card.hidden);
   function show(i) {
     const it = flat[i]; cur = i;
-    vv.src = it.clip; vv.poster = it.poster; vv.playbackRate = speed; vv.play().catch(() => {});
-    document.getElementById("vcat").textContent = `${it.cat.title} · ${it.index + 1} of ${it.cat.exercises.length}`;
+    vv.src = it.clip; vv.poster = it.poster; vv.play().catch(() => {});
+    // When filters hide some clips, also show where this one sits among the clips still shown
+    const list = visibleItems(), pos = list.indexOf(it);
+    document.getElementById("vcat").textContent = `${it.cat.title} · ${it.index + 1} of ${it.cat.exercises.length}` +
+      (list.length < flat.length && pos >= 0 ? ` · ${pos + 1} of ${list.length} shown` : "");
     document.getElementById("vtitle").textContent = it.name + (it.reps ? ` · ${it.reps}` : "");
     document.getElementById("vcue").textContent = it.cue;
+    document.getElementById("vtags").replaceChildren(...it.tags.map(t => el("span", null, t)));
     document.getElementById("vorig").href = ytLink(it.cat.video, it.start);
   }
   function step(d) {
     const list = visibleItems(); if (!list.length) return;
     const pos = list.indexOf(flat[cur]);
-    show(flat.indexOf(list[(pos + d + list.length) % list.length]));
+    const next = pos < 0 ? (d > 0 ? 0 : list.length - 1) : (pos + d + list.length) % list.length;
+    show(flat.indexOf(list[next]));
   }
-  function openViewer(i) { show(i); dlg.showModal(); }
+  // Clock in the viewer's top-right corner, ticking on each whole second while the viewer is open
+  const clock = document.getElementById("vclock");
+  let clockTimer = 0;
+  function tick() {
+    clock.textContent = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    clockTimer = setTimeout(tick, 1000 - Date.now() % 1000);
+  }
+  // Focus the viewer itself (not the × button) so Enter/Space can't trigger a button by accident
+  function openViewer(i) {
+    show(i); clearTimeout(clockTimer); tick(); dlg.showModal();
+    document.getElementById("vbox").focus({ preventScroll: true });
+  }
   document.getElementById("vprev").onclick = () => step(-1);
   document.getElementById("vnext").onclick = () => step(1);
   document.getElementById("vclose").onclick = () => dlg.close();
-  dlg.addEventListener("close", () => { vv.pause(); vv.removeAttribute("src"); vv.load(); });
+  dlg.addEventListener("close", () => { clearTimeout(clockTimer); vv.pause(); vv.removeAttribute("src"); vv.load(); });
   dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
-  document.querySelectorAll("[data-speed]").forEach(b => b.addEventListener("click", () => {
-    speed = parseFloat(b.dataset.speed); vv.playbackRate = speed;
-    document.querySelectorAll("[data-speed]").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-  }));
   document.addEventListener("keydown", e => {
     if (!dlg.open) return;
-    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    // Enter and Space always go to the next exercise, whatever has focus (held keys don't repeat)
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); if (!e.repeat) step(1); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
     else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
-    else if (e.key === " " && e.target.tagName !== "VIDEO") { e.preventDefault(); vv.paused ? vv.play() : vv.pause(); }
   });
 
   // Keep the screen awake while the page is visible (re-acquired after tab switches).
