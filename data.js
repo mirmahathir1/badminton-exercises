@@ -267,6 +267,499 @@ window.EXERCISE_DATA = {
    ]
   },
   {
+   "key": "warmup-10",
+   "title": "Badminton-Specific Warm-Up",
+   "subtitle": "Four stages in about 10 minutes. Small space, no equipment.",
+   "plan": "Mobility & movement prep: 8 reps each side, kept fast-paced. Pulse raisers: one length each in a strip about two court widths long, about 2 minutes. Explosive: 6 reps, or 4 if you're tiring. Optional last minute: coordination and reactions, e.g. throwing tennis balls to each other.",
+   "video": "MTX-CAy0WRY",
+   "videoTitle": "Badminton Specific Warm Up In 10 MINUTES!",
+   "exercises": [
+    {
+     "id": "knee-to-wall",
+     "group": "Mobility & Activation",
+     "name": "Knee to Wall",
+     "cue": "Facing a wall, one foot a short way back: drive the knee forward to touch the wall, heel staying down. Mobilises calves and achilles.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "0:57",
+       "1:05"
+      ]
+     ],
+     "start": 57,
+     "duration": 8.0,
+     "clip": "clips/warmup-10/knee-to-wall.mp4",
+     "poster": "clips/warmup-10/knee-to-wall.jpg"
+    },
+    {
+     "id": "adductor-activation",
+     "group": "Mobility & Activation",
+     "name": "Adductor Activation",
+     "cue": "Lie on your back, bring one leg up and across your body, then out to the other side.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "1:05.2",
+       "1:13.8"
+      ]
+     ],
+     "start": 65,
+     "duration": 8.6,
+     "clip": "clips/warmup-10/adductor-activation.mp4",
+     "poster": "clips/warmup-10/adductor-activation.jpg"
+    },
+    {
+     "id": "single-leg-bridge",
+     "group": "Mobility & Activation",
+     "name": "Single-Leg Hamstring Bridge",
+     "cue": "On your back with one leg raised, drive up through the other heel and squeeze the glutes until hip, quad and core are in a straight line.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "1:14",
+       "1:23.7"
+      ]
+     ],
+     "start": 74,
+     "duration": 9.7,
+     "clip": "clips/warmup-10/single-leg-bridge.mp4",
+     "poster": "clips/warmup-10/single-leg-bridge.jpg"
+    },
+    {
+     "id": "side-leg-raise",
+     "group": "Mobility & Activation",
+     "name": "Glute Activation (Side-Lying Leg Raise)",
+     "cue": "Lie on your side and raise the straight top leg, then lower it with control.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "1:23.9",
+       "1:34.6"
+      ]
+     ],
+     "start": 83,
+     "duration": 10.7,
+     "clip": "clips/warmup-10/side-leg-raise.mp4",
+     "poster": "clips/warmup-10/side-leg-raise.jpg"
+    },
+    {
+     "id": "thread-the-needle",
+     "group": "Mobility & Activation",
+     "name": "Thread the Needle",
+     "cue": "On hands and knees, reach one arm up to the ceiling, then thread it under your body. Mobilises the shoulders and thoracic rotation.",
+     "reps": "8 each arm",
+     "segments": [
+      [
+       "1:34.8",
+       "1:44"
+      ]
+     ],
+     "start": 94,
+     "duration": 9.2,
+     "clip": "clips/warmup-10/thread-the-needle.mp4",
+     "poster": "clips/warmup-10/thread-the-needle.jpg"
+    },
+    {
+     "id": "arabesque",
+     "group": "Movement Prep",
+     "name": "Single-Leg Arabesque",
+     "cue": "Balance on one leg and hinge forward as the other leg extends back, then drive the knee through. Keep the hips square and stay controlled.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "2:02",
+       "2:14.6"
+      ]
+     ],
+     "start": 122,
+     "duration": 12.6,
+     "clip": "clips/warmup-10/arabesque.mp4",
+     "poster": "clips/warmup-10/arabesque.jpg"
+    },
+    {
+     "id": "squat-rotation",
+     "group": "Movement Prep",
+     "name": "Squat with Rotation",
+     "cue": "Squat down and touch the floor, then rotate and reach one arm up to the ceiling. Alternate sides.",
+     "reps": "8 reps",
+     "segments": [
+      [
+       "2:14.8",
+       "2:27.4"
+      ]
+     ],
+     "start": 134,
+     "duration": 12.6,
+     "clip": "clips/warmup-10/squat-rotation.mp4",
+     "poster": "clips/warmup-10/squat-rotation.jpg"
+    },
+    {
+     "id": "clockwork-lunges",
+     "group": "Movement Prep",
+     "name": "Clockwork Lunges",
+     "cue": "Lunge in different directions around you (forward, side, back), returning to the centre each time.",
+     "reps": "8 each leg",
+     "segments": [
+      [
+       "2:27.6",
+       "2:41.2"
+      ]
+     ],
+     "start": 147,
+     "duration": 13.6,
+     "clip": "clips/warmup-10/clockwork-lunges.mp4",
+     "poster": "clips/warmup-10/clockwork-lunges.jpg"
+    },
+    {
+     "id": "jog-side-steps",
+     "group": "Pulse Raisers",
+     "name": "Jog & Side Steps",
+     "cue": "Jog 4 lengths, then side-step one length each way.",
+     "reps": "4 lengths + 1 each way",
+     "segments": [
+      [
+       "3:03.2",
+       "3:11.7"
+      ]
+     ],
+     "start": 183,
+     "duration": 8.5,
+     "clip": "clips/warmup-10/jog-side-steps.mp4",
+     "poster": "clips/warmup-10/jog-side-steps.jpg"
+    },
+    {
+     "id": "chasse",
+     "group": "Pulse Raisers",
+     "name": "Forward & Backward Chassé",
+     "cue": "One length chasséing forwards, one back. Knees bent and centre of gravity low: prepares split steps and push-offs.",
+     "reps": "1 length each",
+     "segments": [
+      [
+       "3:11.8",
+       "3:23.5"
+      ]
+     ],
+     "start": 191,
+     "duration": 11.7,
+     "clip": "clips/warmup-10/chasse.mp4",
+     "poster": "clips/warmup-10/chasse.jpg"
+    },
+    {
+     "id": "side-twists",
+     "group": "Pulse Raisers",
+     "name": "Side Twists",
+     "cue": "Travel sideways, twisting your hips so the feet cross in front and behind. Takes a bit of coordination.",
+     "reps": "1 length each way",
+     "segments": [
+      [
+       "3:24.5",
+       "3:34.1"
+      ]
+     ],
+     "start": 204,
+     "duration": 9.6,
+     "clip": "clips/warmup-10/side-twists.mp4",
+     "poster": "clips/warmup-10/side-twists.jpg"
+    },
+    {
+     "id": "heel-kicks-high-knees",
+     "group": "Pulse Raisers",
+     "name": "Heel Kicks & High Knees",
+     "cue": "One length of heel kicks, then one length of high knees.",
+     "reps": "1 length each",
+     "segments": [
+      [
+       "3:34.2",
+       "3:39.9"
+      ]
+     ],
+     "start": 214,
+     "duration": 5.7,
+     "clip": "clips/warmup-10/heel-kicks-high-knees.mp4",
+     "poster": "clips/warmup-10/heel-kicks-high-knees.jpg"
+    },
+    {
+     "id": "calf-jumps",
+     "group": "Explosive Movement",
+     "name": "Calf Jumps",
+     "cue": "Bounce off the balls of your feet: maximum height, minimum time on the floor.",
+     "reps": "6 reps",
+     "segments": [
+      [
+       "4:18.5",
+       "4:29.7"
+      ]
+     ],
+     "start": 258,
+     "duration": 11.2,
+     "clip": "clips/warmup-10/calf-jumps.mp4",
+     "poster": "clips/warmup-10/calf-jumps.jpg"
+    },
+    {
+     "id": "vertical-jumps",
+     "group": "Explosive Movement",
+     "name": "Vertical Jumps",
+     "cue": "Squat down and jump as high as you can, landing softly.",
+     "reps": "6 reps",
+     "segments": [
+      [
+       "4:29.8",
+       "4:36"
+      ]
+     ],
+     "start": 269,
+     "duration": 6.2,
+     "clip": "clips/warmup-10/vertical-jumps.mp4",
+     "poster": "clips/warmup-10/vertical-jumps.jpg"
+    },
+    {
+     "id": "split-squat-jumps",
+     "group": "Explosive Movement",
+     "name": "Split Squat Jumps",
+     "cue": "From a lunge, jump and switch legs in the air, landing in a lunge. Prepares you for explosive lunges.",
+     "reps": "6 reps",
+     "segments": [
+      [
+       "4:36.1",
+       "4:44.5"
+      ]
+     ],
+     "start": 276,
+     "duration": 8.4,
+     "clip": "clips/warmup-10/split-squat-jumps.mp4",
+     "poster": "clips/warmup-10/split-squat-jumps.jpg"
+    },
+    {
+     "id": "skater-jumps",
+     "group": "Explosive Movement",
+     "name": "Lateral Skater Jumps",
+     "cue": "Push off strongly sideways from one leg and land on the other, on balance and in control.",
+     "reps": "6 each side",
+     "segments": [
+      [
+       "4:44.6",
+       "4:53"
+      ]
+     ],
+     "start": 284,
+     "duration": 8.4,
+     "clip": "clips/warmup-10/skater-jumps.mp4",
+     "poster": "clips/warmup-10/skater-jumps.jpg"
+    },
+    {
+     "id": "fast-feet",
+     "group": "Explosive Movement",
+     "name": "Fast Feet",
+     "cue": "Quick, small steps on the spot, as fast as you can. Mix it up if you like.",
+     "reps": "3 × 10 s",
+     "segments": [
+      [
+       "4:58.6",
+       "5:00.9"
+      ]
+     ],
+     "start": 298,
+     "duration": 2.3,
+     "clip": "clips/warmup-10/fast-feet.mp4",
+     "poster": "clips/warmup-10/fast-feet.jpg"
+    }
+   ]
+  },
+  {
+   "key": "knock-up",
+   "title": "On-Court Warm-Up (Knock-Up)",
+   "subtitle": "The pre-match knock-up most players do, for singles and doubles. Needs a court and a partner.",
+   "plan": "Doubles: drives → clears → drops & lifts → smashes → defence to the net → net reactions → serve & return. Singles: swap defence and net reactions for singles net shots. A few rallies of each, swapping roles. Add cross-court shots if you can, and ask for anything you want: it's your knock-up too.",
+   "video": "MbmdQh4OPl8",
+   "videoTitle": "The Perfect On-Court Warm Up For Badminton Players!",
+   "exercises": [
+    {
+     "id": "flat-drives",
+     "name": "Flat Drives",
+     "cue": "Start with flat drives back and forth to get your timing going and get used to changing grips.",
+     "reps": "To start",
+     "segments": [
+      [
+       "0:30",
+       "0:43.2"
+      ]
+     ],
+     "start": 30,
+     "duration": 13.2,
+     "clip": "clips/knock-up/flat-drives.mp4",
+     "poster": "clips/knock-up/flat-drives.jpg"
+    },
+    {
+     "id": "clears",
+     "name": "Clears",
+     "cue": "A few clears end to end. You only need a handful.",
+     "reps": "A few",
+     "segments": [
+      [
+       "0:43.4",
+       "0:48"
+      ]
+     ],
+     "start": 43,
+     "duration": 4.6,
+     "clip": "clips/knock-up/clears.mp4",
+     "poster": "clips/knock-up/clears.jpg"
+    },
+    {
+     "id": "drops-lifts",
+     "name": "Drops & Lifts",
+     "cue": "One player drops, varying pace and direction; the other lifts, focusing on length. Get a feel for the shuttle speed. Swap after a few rallies, and keep both players moving.",
+     "reps": "A few rallies each way",
+     "segments": [
+      [
+       "0:48.1",
+       "0:59.2"
+      ],
+      [
+       "1:24.8",
+       "1:32"
+      ]
+     ],
+     "start": 48,
+     "duration": 18.3,
+     "clip": "clips/knock-up/drops-lifts.mp4",
+     "poster": "clips/knock-up/drops-lifts.jpg"
+    },
+    {
+     "id": "smash-relift",
+     "name": "Smash & Re-Lift / Lay-Off",
+     "cue": "Smash and have your partner re-lift. For a harder warm-up, smash then follow in to a mid-court lay-off. Swap round.",
+     "reps": "A few each",
+     "segments": [
+      [
+       "1:43",
+       "1:56.6"
+      ]
+     ],
+     "start": 103,
+     "duration": 13.6,
+     "clip": "clips/knock-up/smash-relift.mp4",
+     "poster": "clips/knock-up/smash-relift.jpg"
+    },
+    {
+     "id": "smash-block-lift",
+     "name": "Smash, Block, Lift",
+     "cue": "Short on time? Smash, block, lift, repeat, so both players get to smash.",
+     "reps": "Continuous",
+     "segments": [
+      [
+       "1:56.7",
+       "2:04.3"
+      ]
+     ],
+     "start": 116,
+     "duration": 7.6,
+     "clip": "clips/knock-up/smash-block-lift.mp4",
+     "poster": "clips/knock-up/smash-block-lift.jpg"
+    },
+    {
+     "id": "slice-push",
+     "name": "Slice & Push (Singles)",
+     "cue": "Singles option: play a slice, then move to the service line to push the next shot, or lift it if you both want to work.",
+     "reps": "A few each",
+     "segments": [
+      [
+       "2:08.2",
+       "2:15.4"
+      ]
+     ],
+     "start": 128,
+     "duration": 7.2,
+     "clip": "clips/knock-up/slice-push.mp4",
+     "poster": "clips/knock-up/slice-push.jpg"
+    },
+    {
+     "id": "defence-to-net",
+     "name": "Defence to the Net",
+     "cue": "Defend the attack and work your way forward to the net to get your defence and reactions going. Essential for doubles; beginners can skip it for now.",
+     "reps": "A few rallies each",
+     "segments": [
+      [
+       "2:22.9",
+       "2:38.2"
+      ]
+     ],
+     "start": 142,
+     "duration": 15.3,
+     "clip": "clips/knock-up/defence-to-net.mp4",
+     "poster": "clips/knock-up/defence-to-net.jpg"
+    },
+    {
+     "id": "net-reactions",
+     "name": "Net Reactions (Doubles)",
+     "cue": "Both on the service line, hitting fast and semi-cooperatively: fast eyes, fast grip changes. Add some softer net shots for touch.",
+     "reps": "A few rallies",
+     "segments": [
+      [
+       "2:43.8",
+       "2:49.4"
+      ],
+      [
+       "2:54.7",
+       "3:01.6"
+      ]
+     ],
+     "start": 163,
+     "duration": 12.5,
+     "clip": "clips/knock-up/net-reactions.mp4",
+     "poster": "clips/knock-up/net-reactions.jpg"
+    },
+    {
+     "id": "net-shots",
+     "name": "Net Shots (Singles)",
+     "cue": "Singles net shots, getting comfortable with the feel of the shuttle on the strings.",
+     "reps": "A few rallies",
+     "segments": [
+      [
+       "3:01.7",
+       "3:10.5"
+      ]
+     ],
+     "start": 181,
+     "duration": 8.8,
+     "clip": "clips/knock-up/net-shots.mp4",
+     "poster": "clips/knock-up/net-shots.jpg"
+    },
+    {
+     "id": "cross-court",
+     "name": "Cross-Court Shots",
+     "cue": "Use a full court if you can (or add a few cross-courts at the end of a half-court knock-up) so they aren't new in the match.",
+     "reps": "A few",
+     "segments": [
+      [
+       "3:40",
+       "3:49.6"
+      ]
+     ],
+     "start": 220,
+     "duration": 9.6,
+     "clip": "clips/knock-up/cross-court.mp4",
+     "poster": "clips/knock-up/cross-court.jpg"
+    },
+    {
+     "id": "serve-return",
+     "name": "Serve & Return",
+     "cue": "Finish with serves and returns so you're confident in them before the first point.",
+     "reps": "A few each",
+     "segments": [
+      [
+       "3:52.5",
+       "4:04.7"
+      ]
+     ],
+     "start": 232,
+     "duration": 12.2,
+     "clip": "clips/knock-up/serve-return.mp4",
+     "poster": "clips/knock-up/serve-return.jpg"
+    }
+   ]
+  },
+  {
    "key": "legs",
    "title": "Leg Strength & Power",
    "subtitle": "Explosive leg work for jumps, lunges and recovery.",
@@ -715,6 +1208,104 @@ window.EXERCISE_DATA = {
    ]
   },
   {
+   "key": "weights",
+   "title": "Weights Training",
+   "subtitle": "Four badminton-specific weights exercises (one with two med-ball variations): lunge strength, slam and rotational power, explosive drive, and the back of the shoulder.",
+   "plan": "No reps given: they depend on your fitness and goal. More reps and sets for muscular endurance, fewer for explosive power. New to weights? Start light and get the technique right first.",
+   "video": "U-HFmu4Nm04",
+   "videoTitle": "Weights Training for Badminton Players",
+   "exercises": [
+    {
+     "id": "barbell-lunges",
+     "name": "Barbell Lunges",
+     "cue": "Barbell on your back, alternating legs. Keep the knee in line with the front foot (don't let it collapse) and power out of the bottom of the lunge explosively. The barbell forces good posture and core engagement.",
+     "reps": "Reps not stated",
+     "segments": [
+      [
+       "1:07.3",
+       "1:18"
+      ],
+      [
+       "1:27.6",
+       "1:38.5"
+      ]
+     ],
+     "start": 67,
+     "duration": 21.6,
+     "clip": "clips/weights/barbell-lunges.mp4",
+     "poster": "clips/weights/barbell-lunges.jpg"
+    },
+    {
+     "id": "med-ball-slams",
+     "name": "Med Ball Slams",
+     "cue": "Rise onto your toes and use everything, especially shoulders and core, to slam the med ball into the ground.",
+     "reps": "Reps not stated",
+     "segments": [
+      [
+       "1:44.5",
+       "2:01"
+      ]
+     ],
+     "start": 104,
+     "duration": 16.5,
+     "clip": "clips/weights/med-ball-slams.mp4",
+     "poster": "clips/weights/med-ball-slams.jpg"
+    },
+    {
+     "id": "rotational-throws",
+     "name": "Rotational Med Ball Throws",
+     "cue": "Side-on to a wall. Keep the hips facing forwards and rotate the core and shoulders to throw the ball into the wall. Builds rotational power for a bigger smash: don't just use your legs.",
+     "reps": "Reps not stated",
+     "segments": [
+      [
+       "2:08.5",
+       "2:28.6"
+      ]
+     ],
+     "start": 128,
+     "duration": 20.1,
+     "clip": "clips/weights/rotational-throws.mp4",
+     "poster": "clips/weights/rotational-throws.jpg"
+    },
+    {
+     "id": "step-up-press",
+     "name": "Step-Up & Dumbbell Press",
+     "cue": "Explode off the box with leg and glute power, driving the hips forward, then use that momentum to press the dumbbell overhead with the arm opposite the driving leg. Strengthens the posterior chain; the core stabilises.",
+     "reps": "Reps not stated",
+     "segments": [
+      [
+       "2:32.1",
+       "2:43.6"
+      ],
+      [
+       "2:58",
+       "3:06.8"
+      ]
+     ],
+     "start": 152,
+     "duration": 20.3,
+     "clip": "clips/weights/step-up-press.mp4",
+     "poster": "clips/weights/step-up-press.jpg"
+    },
+    {
+     "id": "single-arm-row",
+     "name": "Single-Arm Dumbbell Row",
+     "cue": "Support yourself with your free hand. Pull the weight up using the back of the shoulder, not the bicep or tricep. Helps decelerate overhead shots and powers the backhand.",
+     "reps": "Reps not stated",
+     "segments": [
+      [
+       "3:07",
+       "3:23.7"
+      ]
+     ],
+     "start": 187,
+     "duration": 16.7,
+     "clip": "clips/weights/single-arm-row.mp4",
+     "poster": "clips/weights/single-arm-row.jpg"
+    }
+   ]
+  },
+  {
    "key": "theraband",
    "title": "Theraband",
    "subtitle": "15 resistance-band exercises: movement, shoulder strengthening and stretching.",
@@ -980,6 +1571,156 @@ window.EXERCISE_DATA = {
    ]
   },
   {
+   "key": "shoulder",
+   "title": "Shoulder Strengthening",
+   "subtitle": "Eight exercises for shoulder strength and endurance and to cut injury risk: four with a theraband, four with little or no equipment.",
+   "plan": "3 rounds of each. No theraband? Do exercises 2 and 3 holding a tin of beans or similar. Exercises 5 and 6 use a light weight in each hand, e.g. two tins of beans (just under 1 kg).",
+   "video": "avLKEV7xOjM",
+   "videoTitle": "Shoulder Strengthening Exercises for Badminton | 'At Home Badminton Training'",
+   "exercises": [
+    {
+     "id": "forward-rotations",
+     "group": "With a Theraband",
+     "name": "Overhead Rotations (Forward)",
+     "cue": "Band anchored behind you. Set the scapula back, elbow at 90° and shoulder height, and pull the hand forward until it's in line with the elbow.",
+     "reps": "15 reps",
+     "segments": [
+      [
+       "1:10",
+       "1:27"
+      ]
+     ],
+     "start": 70,
+     "duration": 17.0,
+     "clip": "clips/shoulder/forward-rotations.mp4",
+     "poster": "clips/shoulder/forward-rotations.jpg"
+    },
+    {
+     "id": "external-rotations",
+     "group": "With a Theraband",
+     "name": "External Rotations",
+     "cue": "Elbow tucked in at your side, scapula set back. Rotate the hand out to the side. Works the rotator cuff.",
+     "reps": "15 reps",
+     "segments": [
+      [
+       "1:29",
+       "1:53"
+      ]
+     ],
+     "start": 89,
+     "duration": 24.0,
+     "clip": "clips/shoulder/external-rotations.mp4",
+     "poster": "clips/shoulder/external-rotations.jpg"
+    },
+    {
+     "id": "backward-rotations",
+     "group": "With a Theraband",
+     "name": "Overhead Rotations (Backward)",
+     "cue": "Face the anchor, elbow at 90°, and bring the hand back. Works the back of the shoulder: overhead backhand power and slowing down overhead forehands.",
+     "reps": "15 reps",
+     "segments": [
+      [
+       "2:00",
+       "2:22"
+      ]
+     ],
+     "start": 120,
+     "duration": 22.0,
+     "clip": "clips/shoulder/backward-rotations.mp4",
+     "poster": "clips/shoulder/backward-rotations.jpg"
+    },
+    {
+     "id": "defence",
+     "group": "With a Theraband",
+     "name": "Resisted Defence",
+     "cue": "Band at waist height. Practise defence swings against the resistance, keeping the elbow out. Do plenty to get the burn going.",
+     "reps": "40 reps",
+     "segments": [
+      [
+       "2:24",
+       "2:42.5"
+      ]
+     ],
+     "start": 144,
+     "duration": 18.5,
+     "clip": "clips/shoulder/defence.mp4",
+     "poster": "clips/shoulder/defence.jpg"
+    },
+    {
+     "id": "arm-flutters",
+     "group": "Little or No Equipment",
+     "name": "Arm Flutters",
+     "cue": "Lie on your front, arms back in line with your body, a light weight in each hand. Lift the shoulder blades, set the scapula back and do quick flutters. Cut the reps if your form slips.",
+     "reps": "40 reps",
+     "segments": [
+      [
+       "3:17",
+       "3:36.8"
+      ]
+     ],
+     "start": 197,
+     "duration": 19.8,
+     "clip": "clips/shoulder/arm-flutters.mp4",
+     "poster": "clips/shoulder/arm-flutters.jpg"
+    },
+    {
+     "id": "arm-circles",
+     "group": "Little or No Equipment",
+     "name": "Arm Circles",
+     "cue": "Arms out straight to the sides, light weight in each hand, shoulder blades squeezed back. Small circles forwards, then the same time backwards.",
+     "reps": "30 s each way",
+     "segments": [
+      [
+       "4:11",
+       "4:34.8"
+      ]
+     ],
+     "start": 251,
+     "duration": 23.8,
+     "clip": "clips/shoulder/arm-circles.mp4",
+     "poster": "clips/shoulder/arm-circles.jpg"
+    },
+    {
+     "id": "frog-hold",
+     "group": "Little or No Equipment",
+     "name": "Frog Hold",
+     "cue": "Low squat, hands shoulder-width apart, knees pressed into your triceps. Rock forward until your weight is on your hands and your feet lift. Can't lift yet? Practise the balance with your feet down.",
+     "reps": "20–30 s",
+     "segments": [
+      [
+       "4:45",
+       "4:52"
+      ],
+      [
+       "5:03",
+       "5:14"
+      ]
+     ],
+     "start": 285,
+     "duration": 18.0,
+     "clip": "clips/shoulder/frog-hold.mp4",
+     "poster": "clips/shoulder/frog-hold.jpg"
+    },
+    {
+     "id": "shuttle-throws",
+     "group": "Little or No Equipment",
+     "name": "Shuttle Throws",
+     "cue": "Side-on as if about to hit an overhead, then throw the shuttle. Conditions the shoulder for overhead hitting; beginners can use it to learn rotation and weight transfer.",
+     "reps": "15 reps",
+     "segments": [
+      [
+       "5:33",
+       "5:53"
+      ]
+     ],
+     "start": 333,
+     "duration": 20.0,
+     "clip": "clips/shoulder/shuttle-throws.mp4",
+     "poster": "clips/shoulder/shuttle-throws.jpg"
+    }
+   ]
+  },
+  {
    "key": "stretch",
    "title": "Stretches",
    "subtitle": "Six post-session stretches for flexibility and injury prevention.",
@@ -1094,6 +1835,326 @@ window.EXERCISE_DATA = {
      "duration": 30.0,
      "clip": "clips/stretch/shoulder-3in1.mp4",
      "poster": "clips/stretch/shoulder-3in1.jpg"
+    }
+   ]
+  },
+  {
+   "key": "stretch-routine",
+   "title": "Stretching Routine (Follow-Along)",
+   "subtitle": "12 full-body stretches in order, head to hips. 15 minutes, no equipment.",
+   "plan": "Hold each stretch 30 s (each side where there are two) and keep breathing. Feel a good stretch but never stretch into pain. Repeat any tight areas afterwards.",
+   "video": "0kuXTh9foT0",
+   "videoTitle": "15 Minute Stretching Routine For Badminton Players (Follow Along)",
+   "exercises": [
+    {
+     "id": "neck",
+     "name": "Neck Stretch",
+     "cue": "Sitting tall, extend one arm out, put the other hand on top of your head and slowly pull it down until you feel it along the side of the neck.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "0:23",
+       "0:37"
+      ]
+     ],
+     "start": 23,
+     "duration": 14.0,
+     "clip": "clips/stretch-routine/neck.mp4",
+     "poster": "clips/stretch-routine/neck.jpg"
+    },
+    {
+     "id": "lats",
+     "name": "Lat Stretch",
+     "cue": "On hands and knees, keep your bum in the air and sink your chest towards the floor, arms reaching forward. Lean into the tighter side (often the racket arm).",
+     "reps": "30 s",
+     "segments": [
+      [
+       "1:41",
+       "1:55"
+      ]
+     ],
+     "start": 101,
+     "duration": 14.0,
+     "clip": "clips/stretch-routine/lats.mp4",
+     "poster": "clips/stretch-routine/lats.jpg"
+    },
+    {
+     "id": "pec-bicep",
+     "name": "Pec & Bicep Stretch",
+     "cue": "On hands and knees, take one arm out to the side and lean into it until you feel it in the bicep and chest. Twist your body away to go deeper.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "2:20",
+       "2:36"
+      ]
+     ],
+     "start": 140,
+     "duration": 16.0,
+     "clip": "clips/stretch-routine/pec-bicep.mp4",
+     "poster": "clips/stretch-routine/pec-bicep.jpg"
+    },
+    {
+     "id": "thread-the-needle",
+     "name": "Thread the Needle",
+     "cue": "On hands and knees, thread one arm under your body, palm up, and drop down for 1–2 s (back of the shoulder). Then rotate it up to the ceiling for 1–2 s. Keep repeating.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "4:30",
+       "4:46"
+      ]
+     ],
+     "start": 270,
+     "duration": 16.0,
+     "clip": "clips/stretch-routine/thread-the-needle.mp4",
+     "poster": "clips/stretch-routine/thread-the-needle.jpg"
+    },
+    {
+     "id": "quad",
+     "name": "Lying Quad Stretch",
+     "cue": "Lie on your front, take your foot in the same-side hand and bring it towards your glute.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "5:14",
+       "5:29"
+      ]
+     ],
+     "start": 314,
+     "duration": 15.0,
+     "clip": "clips/stretch-routine/quad.mp4",
+     "poster": "clips/stretch-routine/quad.jpg"
+    },
+    {
+     "id": "lower-back",
+     "name": "Lower Back Rotation",
+     "cue": "On your back, bring one knee across your chest and gently pull it down with the opposite hand. Look the other way to increase the stretch.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "6:33",
+       "6:49"
+      ]
+     ],
+     "start": 393,
+     "duration": 16.0,
+     "clip": "clips/stretch-routine/lower-back.mp4",
+     "poster": "clips/stretch-routine/lower-back.jpg"
+    },
+    {
+     "id": "straddle-hamstring",
+     "name": "Straddle Hamstring Stretch",
+     "cue": "Sit tall with your legs straight out wide, then walk your hands forwards until you feel a good stretch.",
+     "reps": "30 s",
+     "segments": [
+      [
+       "8:01",
+       "8:16"
+      ]
+     ],
+     "start": 481,
+     "duration": 15.0,
+     "clip": "clips/stretch-routine/straddle-hamstring.mp4",
+     "poster": "clips/stretch-routine/straddle-hamstring.jpg"
+    },
+    {
+     "id": "seated-glute",
+     "name": "Seated Glute Stretch (90/90)",
+     "cue": "Sitting tall, bend both knees to one side so front and back legs are at right angles. Lean over the front knee, chest towards the floor.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "8:43",
+       "8:50"
+      ],
+      [
+       "8:59",
+       "9:10"
+      ]
+     ],
+     "start": 523,
+     "duration": 18.0,
+     "clip": "clips/stretch-routine/seated-glute.mp4",
+     "poster": "clips/stretch-routine/seated-glute.jpg"
+    },
+    {
+     "id": "figure-four",
+     "name": "Lying Figure-4 Glute Stretch",
+     "cue": "Lie down with heels close to your bum and cross one ankle over the other knee. To go deeper, grab behind the supporting thigh and pull it towards your chest.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "10:08",
+       "10:26"
+      ]
+     ],
+     "start": 608,
+     "duration": 18.0,
+     "clip": "clips/stretch-routine/figure-four.mp4",
+     "poster": "clips/stretch-routine/figure-four.jpg"
+    },
+    {
+     "id": "calf-achilles",
+     "name": "Pike Calf & Achilles Stretch",
+     "cue": "In a pike with your heels off the floor, slowly lower one heel to the ground, bring it back up and switch legs.",
+     "reps": "30 s",
+     "segments": [
+      [
+       "11:25",
+       "11:39"
+      ]
+     ],
+     "start": 685,
+     "duration": 14.0,
+     "clip": "clips/stretch-routine/calf-achilles.mp4",
+     "poster": "clips/stretch-routine/calf-achilles.jpg"
+    },
+    {
+     "id": "lunge-hip-opener",
+     "name": "Deep Lunge Hip Opener",
+     "cue": "Deep lunge with the back knee down. Put the same-side hand inside your front foot and move the front knee outward to sink in. Drop onto your elbows to go deeper.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "12:11",
+       "12:29"
+      ]
+     ],
+     "start": 731,
+     "duration": 18.0,
+     "clip": "clips/stretch-routine/lunge-hip-opener.mp4",
+     "poster": "clips/stretch-routine/lunge-hip-opener.jpg"
+    },
+    {
+     "id": "hip-flexor",
+     "name": "Kneeling Hip Flexor Stretch",
+     "cue": "From the lunge, raise your torso, push the back-leg hip forwards and reach that arm over your head. Great if you sit a lot.",
+     "reps": "30 s each side",
+     "segments": [
+      [
+       "14:20",
+       "14:36"
+      ]
+     ],
+     "start": 860,
+     "duration": 16.0,
+     "clip": "clips/stretch-routine/hip-flexor.mp4",
+     "poster": "clips/stretch-routine/hip-flexor.jpg"
+    }
+   ]
+  },
+  {
+   "key": "cooldown",
+   "title": "Cool-Down",
+   "subtitle": "Straight after playing: a light jog, six stretches, then massage and refuel.",
+   "plan": "1) Light jog for a couple of minutes to bring your heart rate down. 2) These six stretches, 30–40 s each (about 7 minutes). 3) Massage tight areas (foam roller, massage ball or massage gun on shoulders, neck, quads, calves), rehydrate, and refuel within 30 minutes, e.g. a banana.",
+   "video": "YH8Ihl1P9w0",
+   "videoTitle": "The Perfect Badminton Cool Down",
+   "exercises": [
+    {
+     "id": "lower-back",
+     "name": "Lower Back Rotation",
+     "cue": "Lie on your back, bring one knee up and across your chest and gently pull it towards the floor with the opposite hand.",
+     "reps": "30–40 s each side",
+     "segments": [
+      [
+       "1:06",
+       "1:15"
+      ]
+     ],
+     "start": 66,
+     "duration": 9.0,
+     "clip": "clips/cooldown/lower-back.mp4",
+     "poster": "clips/cooldown/lower-back.jpg"
+    },
+    {
+     "id": "pigeon",
+     "name": "Pigeon Stretch (Glutes & Hips)",
+     "cue": "Sit with front and back legs both at right angles and lean over the front leg. To advance, straighten the back leg, square your hips and lean over and down.",
+     "reps": "30–40 s each side",
+     "segments": [
+      [
+       "1:35",
+       "1:53.4"
+      ]
+     ],
+     "start": 95,
+     "duration": 18.4,
+     "clip": "clips/cooldown/pigeon.mp4",
+     "poster": "clips/cooldown/pigeon.jpg"
+    },
+    {
+     "id": "quad",
+     "name": "Quad Stretch",
+     "cue": "Lying down, gently pull your foot towards your glute. Can't reach? Wrap a towel around it.",
+     "reps": "30–40 s each side",
+     "segments": [
+      [
+       "2:09.4",
+       "2:17.6"
+      ]
+     ],
+     "start": 129,
+     "duration": 8.2,
+     "clip": "clips/cooldown/quad.mp4",
+     "poster": "clips/cooldown/quad.jpg"
+    },
+    {
+     "id": "hamstring",
+     "name": "Hamstring Stretch",
+     "cue": "On your back, one leg in the air, interlock your hands behind it and pull it gently towards you. Or have a partner hold it, or rest it on a door frame or post.",
+     "reps": "30–40 s each side",
+     "segments": [
+      [
+       "2:17.8",
+       "2:28.9"
+      ]
+     ],
+     "start": 137,
+     "duration": 11.1,
+     "clip": "clips/cooldown/hamstring.mp4",
+     "poster": "clips/cooldown/hamstring.jpg"
+    },
+    {
+     "id": "calves",
+     "name": "Down-Dog Calf Stretch",
+     "cue": "In downward dog, sit into the stretch on one calf, then change to the other side.",
+     "reps": "30–40 s",
+     "segments": [
+      [
+       "2:39",
+       "2:46.6"
+      ]
+     ],
+     "start": 159,
+     "duration": 7.6,
+     "clip": "clips/cooldown/calves.mp4",
+     "poster": "clips/cooldown/calves.jpg"
+    },
+    {
+     "id": "shoulder-3in1",
+     "name": "Shoulder 3-in-1",
+     "cue": "From child's pose: (1) lean into one shoulder for the lat, (2) bring the arm round, thumb and index finger on the floor, for pec & bicep, (3) bring the arm through for the back of the shoulder.",
+     "reps": "30–40 s each side",
+     "segments": [
+      [
+       "3:12",
+       "3:19"
+      ],
+      [
+       "3:23",
+       "3:30"
+      ],
+      [
+       "3:33",
+       "3:40"
+      ]
+     ],
+     "start": 192,
+     "duration": 21.0,
+     "clip": "clips/cooldown/shoulder-3in1.mp4",
+     "poster": "clips/cooldown/shoulder-3in1.jpg"
     }
    ]
   }
